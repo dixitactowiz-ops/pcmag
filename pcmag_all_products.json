@@ -1,0 +1,4159 @@
+[
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 1,
+        "product_name": "HP OmniBook 5 14 (Snapdragon)",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#hp-omnibook-5-14",
+        "brand": "HP",
+        "rating": "4.0",
+        "price": "629.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Field-leading battery life\r",
+            "Aggressively priced, and speedy enough for the cost\r",
+            "Vivid OLED display\r",
+            "Ultra-thin, light design"
+        ],
+        "negative_notes": [
+            "Plastic keyboard deck could use stiffening\r",
+            "Ho-hum graphics performance"
+        ],
+        "specifications": {
+            "Class": "Ultraportable",
+            "Processor": "Qualcomm Snapdragon X Plus (X1P-42-100)",
+            "RAM (as Tested)": "32 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "14 inches",
+            "Native Display Resolution": "1920 by 1200",
+            "Panel Technology": "OLED",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "60 Hz",
+            "Graphics Processor": "Qualcomm Adreno X1-45",
+            "Wireless Networking": "Wi-Fi 6E, Bluetooth 5.3",
+            "Dimensions (HWD)": "0.6 by 12.3 by 8.6 inches",
+            "Weight": "2.98 lbs",
+            "Operating System": "Windows 11",
+            "Tested Battery Life (Hours:Minutes)": "34:48"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 2,
+        "product_name": "Dell XPS 14 (2026)",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#dell-xps-14-2026",
+        "brand": "Dell",
+        "rating": "4.0",
+        "price": "14",
+        "currency": "USD",
+        "positive_notes": [
+            "Vivid OLED screen\r",
+            "Potent flagship Intel chip\r",
+            "Class-leading battery life\r",
+            "Premium metal build\r",
+            "Standout 4K webcam and high-fidelity speakers\r",
+            "Warranty includes a year of onsite coverage"
+        ],
+        "negative_notes": [
+            "Pricey configurations\r",
+            "All ports are Thunderbolt/USB Type-C"
+        ],
+        "specifications": {
+            "Class": "Ultraportable",
+            "Processor": "Intel Core Ultra X7 358H",
+            "RAM (as Tested)": "32 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "14 inches",
+            "Native Display Resolution": "2880 by 1800",
+            "Touch Screen": "Yes",
+            "Panel Technology": "OLED",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "120 Hz",
+            "Graphics Processor": "Intel Arc B390",
+            "Wireless Networking": "Wi-Fi 7, Bluetooth 6",
+            "Dimensions (HWD)": "0.58 by 12.2 by 8.3 inches",
+            "Weight": "3 lbs",
+            "Operating System": "Windows 11 Home",
+            "Tested Battery Life (Hours:Minutes)": "21:02"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 3,
+        "product_name": "Apple MacBook Air 13-Inch (2026, M5) [Review]",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#apple-macbook-air-13-inch-2026-m5",
+        "brand": "Apple",
+        "rating": "4.0",
+        "price": "1049.99",
+        "currency": "USD",
+        "positive_notes": [
+            "M5 CPU whizzes through productivity and graphics tasks\r",
+            "Still a standout thin, all-metal design\r",
+            "Boosted SSD speed and capacity justifies bump up in starting price\r",
+            "Quiet, fanless performance"
+        ],
+        "negative_notes": [
+            "Battery life down a bit versus M4 model, but still competitive\r",
+            "No external design changes\r",
+            "Display still lacks OLED option"
+        ],
+        "specifications": {
+            "Class": "Ultraportable",
+            "Processor": "Apple M5 (10-core)",
+            "RAM (as Tested)": "16 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "13.6 inches",
+            "Native Display Resolution": "2560 by 1664",
+            "Panel Technology": "LED",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "60 Hz",
+            "Graphics Processor": "Apple M5 (10-core)",
+            "Wireless Networking": "Wi-Fi 7, Bluetooth",
+            "Dimensions (HWD)": "0.44 by 12 by 8.5 inches",
+            "Weight": "2.7 pounds",
+            "Operating System": "Apple macOS Tahoe",
+            "Tested Battery Life (Hours:Minutes)": "18:04"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 4,
+        "product_name": "Apple MacBook Neo",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#apple-macbook-neo",
+        "brand": "Apple",
+        "rating": "4.5",
+        "price": "589",
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent speeds for basic computing\r",
+            "Impressive graphics performance\r",
+            "Sharper, more colorful display than almost any budget laptop\r",
+            "Premium, rigid aluminum build\r",
+            "Surprisingly low price for the package"
+        ],
+        "negative_notes": [
+            "Limited selection of physical ports\r",
+            "One USB port is USB 2.0\r",
+            "No keyboard backlighting"
+        ],
+        "specifications": {
+            "Class": "Budget, Ultraportable",
+            "Processor": "Apple A18 Pro",
+            "RAM (as Tested)": "8 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "256 GB",
+            "Screen Size": "13 inches",
+            "Native Display Resolution": "2408 by 1506",
+            "Panel Technology": "LED",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "60 Hz",
+            "Graphics Processor": "Apple A18 Pro (5-core)",
+            "Wireless Networking": "Wi-Fi 6E, Bluetooth 6",
+            "Dimensions (HWD)": "0.5 by 11.7 by 8.1 inches",
+            "Weight": "2.7 lbs",
+            "Operating System": "Apple macOS",
+            "Tested Battery Life (Hours:Minutes)": "15:35"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 5,
+        "product_name": "MSI Prestige 14 Flip AI+",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#msi-prestige-14-flip-ai-plus",
+        "brand": "MSI",
+        "rating": "4.0",
+        "price": "1699.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Record-setting battery life in rundown testing\r",
+            "Speedy overall performance for a compact 2-in-1\r",
+            "Generous mix of ports for its size\r",
+            "Nano Pen stylus with in-chassis storage"
+        ],
+        "negative_notes": [
+            "Dim display (even for an OLED)\r",
+            "Can run hot under heavy processor load\r",
+            "So-so webcam quality"
+        ],
+        "specifications": {
+            "Class": "Convertible 2-in-1",
+            "Processor": "Intel Core Ultra X7 358H",
+            "RAM (as Tested)": "32 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "14 inches",
+            "Native Display Resolution": "1920 by 1200",
+            "Touch Screen": "Yes",
+            "Panel Technology": "OLED",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "60 Hz",
+            "Graphics Processor": "Intel Arc B390",
+            "Wireless Networking": "Wi-Fi 7, Bluetooth 6",
+            "Dimensions (HWD)": "0.55 by 12.4 by 8.7 inches",
+            "Weight": "3.02 lbs",
+            "Operating System": "Windows 11",
+            "Tested Battery Life (Hours:Minutes)": "42:06"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 6,
+        "product_name": "Lenovo ThinkPad X1 Carbon Gen 13 Aura Edition",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#lenovo-thinkpad-x1-carbon-gen-13-aura-edition",
+        "brand": "Lenovo",
+        "rating": "5.0",
+        "price": "1999",
+        "currency": "USD",
+        "positive_notes": [
+            "A nearly perfect portable PC\r",
+            "Remarkably light\r",
+            "Gorgeous 2.8K OLED display\r",
+            "Fine keyboard\r",
+            "Generous array of ports for its size and profile"
+        ],
+        "negative_notes": [
+            "No SD or microSD card slot\r",
+            "WWAN option not available yet"
+        ],
+        "specifications": {
+            "Class": "Business, Ultraportable",
+            "Processor": "Intel Core Ultra 7 258V",
+            "RAM (as Tested)": "32 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "512 GB",
+            "Screen Size": "14 inches",
+            "Native Display Resolution": "2880 by 1800",
+            "Panel Technology": "OLED",
+            "Variable Refresh Support": "Manual",
+            "Screen Refresh Rate": "120 Hz",
+            "Graphics Processor": "Intel Arc Graphics 140V",
+            "Wireless Networking": "Wi-Fi 7, Bluetooth",
+            "Dimensions (HWD)": "0.56 by 12.3 by 8.5 inches",
+            "Weight": "2.17 lbs",
+            "Operating System": "Windows 11 Pro",
+            "Tested Battery Life (Hours:Minutes)": "19:49"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 7,
+        "product_name": "Acer Chromebook Plus Spin 714",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#acer-chromebook-plus-spin-714",
+        "brand": "Acer",
+        "rating": "5.0",
+        "price": "549",
+        "currency": "USD",
+        "positive_notes": [
+            "New AI features supercharge ChromeOS\r",
+            "12 months free Google One with Gemini Advanced \r",
+            "Versatile, durable 2-in-1 design\r",
+            "Intel Core Ultra processing and on-device AI\r",
+            "Excellent battery life \r",
+            "Clear, colorful touch screen"
+        ],
+        "negative_notes": [
+            "Pen not included\r",
+            "ChromeOS still has quirks"
+        ],
+        "specifications": {
+            "Class": "Chromebook, Convertible 2-in-1",
+            "Processor": "Intel Core Ultra 5 115U",
+            "RAM (as Tested)": "8 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "256 GB",
+            "Screen Size": "14 inches",
+            "Native Display Resolution": "1920 by 1200",
+            "Touch Screen": "Yes",
+            "Panel Technology": "IPS",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "60 Hz",
+            "Graphics Processor": "Intel Graphics",
+            "Wireless Networking": "Wi-Fi 6E, Bluetooth 5.2",
+            "Dimensions (HWD)": "0.71 by 12.4 by 8.8 inches",
+            "Weight": "3.21 lbs",
+            "Operating System": "Chrome OS",
+            "Tested Battery Life (Hours:Minutes)": "14:46"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 8,
+        "product_name": "MSI Raider 18 HX AI",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#msi-raider-18-hx-ai",
+        "brand": "MSI",
+        "rating": "4.0",
+        "price": "3899",
+        "currency": "USD",
+        "positive_notes": [
+            "Exceptional performance\r",
+            "Dazzling mini-LED screen\r",
+            "Potent audio\r",
+            "Decent battery life"
+        ],
+        "negative_notes": [
+            "Mostly plastic chassis\r",
+            "Loud fans\r",
+            "So-so keyboard"
+        ],
+        "specifications": {
+            "Class": "Gaming, Desktop Replacement",
+            "Processor": "Intel Core Ultra 9 285HX",
+            "RAM (as Tested)": "64 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "2 TB",
+            "Secondary Drive Type": "SSD",
+            "Secondary Drive Capacity (as Tested)": "2 TB",
+            "Screen Size": "18 inches",
+            "Native Display Resolution": "3840 by 2400",
+            "Panel Technology": "IPS",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "120 Hz",
+            "Graphics Processor": "Nvidia GeForce RTX 5080 Laptop GPU",
+            "Graphics Memory": "16 GB",
+            "Wireless Networking": "Bluetooth 5.4, Wi-Fi 7",
+            "Dimensions (HWD)": "1.26 by 15.9 by 12.1 inches",
+            "Weight": "7.94 lbs",
+            "Operating System": "Windows 11 Home",
+            "Tested Battery Life (Hours:Minutes)": "5:37"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 9,
+        "product_name": "MSI Katana 15 HX",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#msi-katana-15-hx",
+        "brand": "MSI",
+        "rating": "4.0",
+        "price": "1109.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Capable everyday productivity performance\r",
+            "RTX 5050 stands up to demanding games with DLSS 4\r",
+            "Comfortable keyboard with RGB lighting\r",
+            "Varied connectivity"
+        ],
+        "negative_notes": [
+            "Just 512GB storage is tight for modern gaming\r",
+            "Dim display\r",
+            "Chunky for a 15-inch laptop"
+        ],
+        "specifications": {
+            "Class": "Gaming",
+            "Processor": "Intel Core i7-14650HX",
+            "RAM (as Tested)": "16 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "512 GB",
+            "Screen Size": "15.6 inches",
+            "Native Display Resolution": "1920 by 1080",
+            "Panel Technology": "IPS",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "144 Hz",
+            "Graphics Processor": "Nvidia GeForce RTX 5050 Laptop GPU",
+            "Graphics Memory": "8 GB",
+            "Wireless Networking": "Wi-Fi 6E, Bluetooth",
+            "Dimensions (HWD)": "1 by 14.1 by 10.3 inches",
+            "Weight": "5.29 lbs",
+            "Operating System": "Windows 11 Home",
+            "Tested Battery Life (Hours:Minutes)": "8:11"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 10,
+        "product_name": "Framework Laptop 16 (2025)",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#framework-laptop-16-2025",
+        "brand": null,
+        "rating": "4.5",
+        "price": "1599.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Powerful, removable RTX 5070 GPU\r",
+            "Modular, customizable design\r",
+            "Helpful DIY and upgrade guides\r",
+            "Unparalleled connectivity"
+        ],
+        "negative_notes": [
+            "Middling battery life\r",
+            "DIY edition and upgrades could overwhelm the average user"
+        ],
+        "specifications": {
+            "Class": "Desktop Replacement",
+            "Processor": "AMD Ryzen AI 9 HX 370",
+            "RAM (as Tested)": "32 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "16 inches",
+            "Native Display Resolution": "2,560 by 1,600",
+            "Panel Technology": "IPS",
+            "Variable Refresh Support": "G-Sync",
+            "Screen Refresh Rate": "165 Hz",
+            "Graphics Processor": "Nvidia GeForce RTX 5070 Laptop GPU",
+            "Graphics Memory": "8 GB",
+            "Wireless Networking": "Wi-Fi 7",
+            "Dimensions (HWD)": "0.82 by 14 by 11.4 inches",
+            "Weight": "5.29 lbs",
+            "Operating System": "Windows 11",
+            "Tested Battery Life (Hours:Minutes)": "7:04"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 11,
+        "product_name": "Lenovo Yoga 9i Gen 10",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#lenovo-yoga-9i-gen-10-aura-edition",
+        "brand": "Lenovo",
+        "rating": "4.0",
+        "price": "1393.99",
+        "currency": "USD",
+        "positive_notes": [
+            "On-point productivity performance\r",
+            "Gorgeous, sturdy 2-in-1 build\r",
+            "Spectacular OLED display\r",
+            "Excellent battery life"
+        ],
+        "negative_notes": [
+            "Click-button touchpad\r",
+            "A little expensive for the component mix"
+        ],
+        "specifications": {
+            "Class": "Convertible 2-in-1",
+            "Processor": "Intel Core Ultra 7 258V",
+            "RAM (as Tested)": "32 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "14 inches",
+            "Native Display Resolution": "2880 by 1800",
+            "Touch Screen": "Yes",
+            "Panel Technology": "OLED",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "120 Hz",
+            "Graphics Processor": "Intel Arc Graphics 140V",
+            "Wireless Networking": "Wi-Fi 7, Bluetooth 5.4",
+            "Dimensions (HWD)": "0.63 by 12.4 by 8.7 inches",
+            "Weight": "2.91 lbs",
+            "Operating System": "Windows 11 Home",
+            "Tested Battery Life (Hours:Minutes)": "21:56"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 12,
+        "product_name": "Asus ProArt PZ13 (HT5306)",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#asus-proart-pz13",
+        "brand": "Asus",
+        "rating": "4.0",
+        "price": "899.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Gorgeous OLED touch screen\r",
+            "Kickstand cover and above-average keyboard included\r",
+            "Dual high-quality cameras\r",
+            "SD card slot\r",
+            "Affordable price"
+        ],
+        "negative_notes": [
+            "Pen not included\r",
+            "Scanty port selection and no headphone jack\r",
+            "Arm software compatibility concerns\r",
+            "No WWAN option"
+        ],
+        "specifications": {
+            "Class": "Detachable 2-in-1",
+            "Processor": "Qualcomm Snapdragon X Plus (X1P-42-100)",
+            "RAM (as Tested)": "16 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "13.3 inches",
+            "Native Display Resolution": "2880 by 1800",
+            "Touch Screen": "Yes",
+            "Panel Technology": "OLED",
+            "Variable Refresh Support": "None",
+            "Screen Refresh Rate": "60 Hz",
+            "Graphics Processor": "Qualcomm Adreno GPU",
+            "Wireless Networking": "Wi-Fi 7, Bluetooth 5.4",
+            "Dimensions (HWD)": "0.35 by 11.7 by 8 inches",
+            "Weight": "1.87 lbs",
+            "Operating System": "Windows 11 Home",
+            "Tested Battery Life (Hours:Minutes)": "17:47"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 13,
+        "product_name": "Apple MacBook Pro 14-inch (2025, M5) Z1KK3LL/A",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#apple-macbook-pro-14-inch-2025-m5",
+        "brand": "Apple",
+        "rating": "4.5",
+        "price": "1591.58",
+        "currency": "USD",
+        "positive_notes": [
+            "M5 is a monster CPU and GPU upgrade\r",
+            "AI boosted with GPU Neural Accelerators\r",
+            "Same price as 2024 model"
+        ],
+        "negative_notes": [
+            "No changes to outer design\r",
+            "Connectivity stuck at Wi-Fi 6E, Thunderbolt 4"
+        ],
+        "specifications": {
+            "Class": "Desktop Replacement",
+            "Processor": "Apple M5 (10-core)",
+            "RAM (as Tested)": "32 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "14.2 inches",
+            "Native Display Resolution": "3024 by 1964",
+            "Panel Technology": "Mini LED",
+            "Variable Refresh Support": "ProMotion",
+            "Screen Refresh Rate": "120 Hz",
+            "Graphics Processor": "Apple M5 (10-core)",
+            "Wireless Networking": "Wi-Fi 6E, Bluetooth 5.3",
+            "Dimensions (HWD)": "0.61 by 12.3 by 8.7 inches",
+            "Weight": "3.4 pounds",
+            "Operating System": "Apple macOS Tahoe",
+            "Tested Battery Life (Hours:Minutes)": "24:06"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-laptops",
+        "position": 14,
+        "product_name": "Dell Pro Max 18 Plus",
+        "product_url": "https://www.pcmag.com/picks/the-best-laptops#dell-pro-max-18-plus",
+        "brand": "Dell",
+        "rating": "4.0",
+        "price": "5502.64",
+        "currency": "USD",
+        "positive_notes": [
+            "Ultra performance\r",
+            "Top-end build quality\r",
+            "Vivid display\r",
+            "Supports 256GB RAM, four storage drives\r",
+            "Excellent connectivity and security"
+        ],
+        "negative_notes": [
+            "Pricey\r",
+            "No 4K or OLED screen options\r",
+            "Short battery life"
+        ],
+        "specifications": {
+            "Class": "Workstation",
+            "Processor": "Intel Core Ultra 9 285HX",
+            "RAM (as Tested)": "128 GB",
+            "Boot Drive Type": "SSD",
+            "Boot Drive Capacity (as Tested)": "1 TB",
+            "Secondary Drive Type": "SSD",
+            "Secondary Drive Capacity (as Tested)": "1 TB",
+            "Screen Size": "18 inches",
+            "Native Display Resolution": "2560 by 1600",
+            "Panel Technology": "IPS",
+            "Screen Refresh Rate": "120 Hz",
+            "Graphics Processor": "Nvidia RTX PRO 5000",
+            "Graphics Memory": "24 GB",
+            "Wireless Networking": "Wi-Fi 7, Bluetooth 5.4",
+            "Dimensions (HWD)": "1.19 by 15.8 by 11.0 inches",
+            "Weight": "7.17 lbs",
+            "Operating System": "Windows 11 Pro",
+            "Tested Battery Life (Hours:Minutes)": "4:20"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 1,
+        "product_name": "Apple iPad (2025)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#apple-ipad-11th-gen-2025",
+        "brand": "Apple",
+        "rating": "4.0",
+        "price": "299.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Most affordable iPad\r",
+            "Good everyday performance\r",
+            "High-quality hardware\r",
+            "Improved storage options"
+        ],
+        "negative_notes": [
+            "No Apple Intelligence\r",
+            "Hardly anything new"
+        ],
+        "specifications": {
+            "Operating System": "IPadOS 18",
+            "Dimensions": "9.79 by 7.07 by 0.28 inches",
+            "Weight": "1.05 lbs",
+            "Screen Size": "11 inches",
+            "Screen Resolution": "2,360 by 1,640 pixels",
+            "CPU": "Apple A16",
+            "Storage Capacity": "128 GB",
+            "Battery Life": "Up to 10 hours"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 2,
+        "product_name": "Amazon Fire HD 10 (2023)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#amazon-fire-hd-10-2023",
+        "brand": "Amazon",
+        "rating": "4.0",
+        "price": "139.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Affordable\r",
+            "Good build quality\r",
+            "Decent display\r",
+            "Alexa Echo Show mode"
+        ],
+        "negative_notes": [
+            "Limited app selection \r",
+            "Amazon-focused content"
+        ],
+        "specifications": {
+            "Operating System": "Amazon Fire OS",
+            "Dimensions": "9.69 by 6.49 by 0.34 inches",
+            "Weight": "15.3 oz",
+            "Screen Size": "10.1 inches",
+            "Screen Resolution": "1,920 by 1,200 pixels",
+            "CPU": "MediaTek",
+            "Storage Capacity": "32 GB",
+            "Battery Life": "10 hours, 18 minutes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 3,
+        "product_name": "Lenovo Idea Tab Pro",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#lenovo-idea-tab-pro",
+        "brand": "Lenovo",
+        "rating": "4.0",
+        "price": "279.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Large, sharp screen\r",
+            "Useful multitasking modes\r",
+            "Stylus and fast charger included\r",
+            "Supports microSD cards"
+        ],
+        "negative_notes": [
+            "Display could be brighter\r",
+            "No IP rating"
+        ],
+        "specifications": {
+            "Operating System": "Android 14",
+            "Dimensions": "7.44 by 11.49 by 0.27 inches",
+            "Weight": "1.37 pounds",
+            "Screen Size": "12.7 inches",
+            "Screen Resolution": "2,944 by 1,840 pixels",
+            "CPU": "MediaTek Dimensity 8300",
+            "Storage Capacity": "128 GB",
+            "Battery Life": "8 hours, 21 minutes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 4,
+        "product_name": "Apple iPad Air (M4, 2026)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#apple-ipad-air-m4-2026",
+        "brand": "Apple",
+        "rating": "4.0",
+        "price": "559",
+        "currency": "USD",
+        "positive_notes": [
+            "Swift performance\r",
+            "Vibrant screen\r",
+            "Excellent radios\r",
+            "Good cameras"
+        ],
+        "negative_notes": [
+            "No Face ID\r",
+            "Not waterproof"
+        ],
+        "specifications": {
+            "Operating System": "iPadOS 26",
+            "Dimensions": "9.74 by 7.02 by 0.24 inches",
+            "Weight": "1.02 lbs",
+            "Screen Size": "11 inches",
+            "Screen Resolution": "2,360 by 1,640 pixels",
+            "CPU": "Apple M4",
+            "Storage Capacity": "128 GB",
+            "Battery Life": "Up to 10 hours"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 5,
+        "product_name": "Apple iPad Pro (M5)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#apple-ipad-pro-m5-2025",
+        "brand": "Apple",
+        "rating": "4.0",
+        "price": "899",
+        "currency": "USD",
+        "positive_notes": [
+            "Lightning-fast performance\r",
+            "A graphics powerhouse\r",
+            "Excellent screen\r",
+            "Quick 5G and Wi-Fi speeds\r",
+            "Capable cameras"
+        ],
+        "negative_notes": [
+            "Battery life could be longer\r",
+            "No IP rating\r",
+            "Little is new"
+        ],
+        "specifications": {
+            "Operating System": "iPadOS 26",
+            "Dimensions": "11.09 by 8.48 by 0.20 inches",
+            "Weight": "1.28 lb",
+            "Screen Size": "13 inches",
+            "Screen Resolution": "2,752 by 2,064 pixels",
+            "CPU": "Apple M5",
+            "Storage Capacity": "256 GB",
+            "Battery Life": "8 hours, 11 minutes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 6,
+        "product_name": "Samsung Galaxy Tab S10 FE+",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#samsung-galaxy-tab-s10-fe-plus",
+        "brand": "Samsung",
+        "rating": "4.0",
+        "price": "775.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Large, sharp display\r",
+            "Thin and light design\r",
+            "Impressive performance\r",
+            "Includes S Pen stylus\r",
+            "Powerful productivity software"
+        ],
+        "negative_notes": [
+            "No Galaxy AI\r",
+            "5G limited to smaller model"
+        ],
+        "specifications": {
+            "Operating System": "Android 15",
+            "Dimensions": "7.66 by 11.83 by 0.24 inches",
+            "Weight": "1.46 lbs",
+            "Screen Size": "13.1 inches",
+            "Screen Resolution": "2,880 by 1,800 pixels",
+            "CPU": "Samsung Exynos 1580",
+            "Storage Capacity": "128 GB",
+            "Battery Life": "7 hours, 45 minutes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 7,
+        "product_name": "Samsung Galaxy Tab S11 Ultra",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#samsung-galaxy-tab-s11-ultra",
+        "brand": "Samsung",
+        "rating": "4.0",
+        "price": "1089",
+        "currency": "USD",
+        "positive_notes": [
+            "Large, gorgeous display\r",
+            "Fantastic performance\r",
+            "Long battery life\r",
+            "Productivity-focused software\r",
+            "Included S Pen stylus"
+        ],
+        "negative_notes": [
+            "Big and heavy\r",
+            "Expensive"
+        ],
+        "specifications": {
+            "Operating System": "Android 16",
+            "Dimensions": "8.21 by 12.85 by 0.20 inches",
+            "Weight": "1.53 lbs",
+            "Screen Size": "14.6 inches",
+            "Screen Resolution": "2,960 by 1,848 pixels",
+            "CPU": "MediaTek Dimensity 9400+",
+            "Storage Capacity": "256 GB",
+            "Battery Life": "11 hours, 10 minutes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 8,
+        "product_name": "Samsung Galaxy Tab A9+",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#samsung-galaxy-tab-a9-plus",
+        "brand": "Samsung",
+        "rating": "4.0",
+        "price": "219.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Affordable\r",
+            "Large screen\r",
+            "Good performance\r",
+            "Expandable storage\r",
+            "Software aids productivity"
+        ],
+        "negative_notes": [
+            "No fingerprint sensor\r",
+            "Low base storage"
+        ],
+        "specifications": {
+            "Operating System": "Android 13",
+            "Dimensions": "10.1 by 6.6 by 0.3 inches",
+            "Weight": "1.06 lbs",
+            "Screen Size": "11 inches",
+            "Screen Resolution": "1,920 by 1,200 pixels",
+            "CPU": "Qualcomm Snapdragon 695",
+            "Storage Capacity": "64 GB",
+            "Battery Life": "7 hours"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 9,
+        "product_name": "Apple iPad Mini 128GB 8.3\" A17 Pro WiFi Tablet (Blue)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#apple-ipad-mini-2024",
+        "brand": "Apple",
+        "rating": "4.0",
+        "price": "487.39",
+        "currency": "USD",
+        "positive_notes": [
+            "Compact and portable\r",
+            "High-quality hardware\r",
+            "Solid performance\r",
+            "Supports Apple Intelligence\r",
+            "Works with Apple Pencil Pro"
+        ],
+        "negative_notes": [
+            "Dated design \r",
+            "Few real upgrades"
+        ],
+        "specifications": {
+            "Operating System": "IPadOS 18",
+            "Dimensions": "7.7 by 5.3 by 0.3 inche",
+            "Weight": "0.65 lbs",
+            "Screen Size": "8.3 inches",
+            "Screen Resolution": "2,226 by 1,448 pixels",
+            "CPU": "Apple A17 Pro",
+            "Storage Capacity": "128 GB",
+            "Battery Life": "7 hours, 23 minutes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tablets",
+        "position": 10,
+        "product_name": "Amazon Fire HD 8 (2024)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tablets#amazon-fire-hd-8-2024",
+        "brand": "Amazon",
+        "rating": "3.5",
+        "price": "129.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Affordable\r",
+            "Good battery life\r",
+            "Lightweight"
+        ],
+        "negative_notes": [
+            "So-so display\r",
+            "Limited app support\r",
+            "Poor cameras"
+        ],
+        "specifications": {
+            "Operating System": "Amazon Fire OS",
+            "Dimensions": "7.94 by 5.40 by 0.37 inches",
+            "Weight": "11.88 oz",
+            "Screen Size": "8 inches",
+            "Screen Resolution": "1,280 by 800 pixels",
+            "CPU": "Hexa-core 2.0 GHz",
+            "Storage Capacity": "32 GB",
+            "Battery Life": "9 hours, 41 minutes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 1,
+        "product_name": "TP-Link Archer AXE75",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#tp-link-archer-axe75",
+        "brand": "TP-Link",
+        "rating": "4.0",
+        "price": "99.98",
+        "currency": "USD",
+        "positive_notes": [
+            "Easy to install\r",
+            "Reasonably priced\r",
+            "6GHz transmissions\r",
+            "Solid throughput performance\r",
+            "Includes HomeShield software\r",
+            "Mesh ready"
+        ],
+        "negative_notes": [
+            "Middling file transfer performance\r",
+            "No multi-gig ports\r",
+            "Some features require a subscription"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11ax with 6E",
+            "Wi-Fi Speed (Total Rated Throughput)": "AXE5400",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "4",
+            "Number of USB ports": "1",
+            "Number of Antennas": "6",
+            "Number of Bands": "3",
+            "Wireless Networking Security": "WPA2, WPA3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Quality of Service": "Yes",
+            "VPN Client Pre-Installed": "Yes",
+            "Anti-Malware Tools": "Yes",
+            "Wireless Parental Controls": "Yes",
+            "Beamforming": "Yes",
+            "Guest Networking": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 2,
+        "product_name": "TP-Link Archer BE3600",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#tp-link-archer-be230-be3600-dual-band-wi-fi-7-router",
+        "brand": "TP-Link",
+        "rating": "3.5",
+        "price": "74.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Reasonably priced\r",
+            "Solid throughput performance\r",
+            "Multi-gig connectivity\r",
+            "Includes parental controls and network security software"
+        ],
+        "negative_notes": [
+            "No 6GHz band\r",
+            "Does not support 320MHz channels\r",
+            "Middling signal coverage"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11be",
+            "Wi-Fi Speed (Total Rated Throughput)": "BE3600",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "4",
+            "Number of USB ports": "1",
+            "Number of Antennas": "4",
+            "Number of Bands": "2",
+            "Wireless Networking Security": "WPA2, WPA3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Quality of Service": "Yes",
+            "VPN Client Pre-Installed": "Yes",
+            "Anti-Malware Tools": "Yes",
+            "Wireless Parental Controls": "Yes",
+            "Beamforming": "Yes",
+            "Guest Networking": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 3,
+        "product_name": "Asus RT-BE96U Router",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#asus-rt-be96u",
+        "brand": "Asus",
+        "rating": "4.0",
+        "price": "499.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Strong performance\r",
+            "Wi-Fi 7 support with 6GHz transmissions\r",
+            "10GbE WAN/LAN\r",
+            "320MHz channel bandwidth\r",
+            "Includes parental control and network security software"
+        ],
+        "negative_notes": [
+            "Expensive\r",
+            "Physically large"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11be",
+            "Wi-Fi Speed (Total Rated Throughput)": "BE19000",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "5",
+            "Number of USB ports": "2",
+            "Number of Antennas": "8",
+            "Number of Bands": "3",
+            "Wireless Networking Security": "WPA2, WPA3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Quality of Service": "Yes",
+            "VPN Client Pre-Installed": "Yes",
+            "Anti-Malware Tools": "Yes",
+            "Wireless Parental Controls": "Yes",
+            "Link Aggregation": "Yes",
+            "Beamforming": "Yes",
+            "Guest Networking": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 4,
+        "product_name": "TP-Link Archer AXE95 AXE7800 Tri-Band Wi-Fi 6E Router",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#tp-link-archer-axe95-axe7800-tri-band-wi-fi-6e-router",
+        "brand": "TP-Link",
+        "rating": "4.0",
+        "price": "99.95",
+        "currency": "USD",
+        "positive_notes": [
+            "Fast throughput performance\r",
+            "Multi-gig WAN/LAN\r",
+            "6GHz transmissions\r",
+            "Includes parental control and network security tools\r",
+            "Mesh ready"
+        ],
+        "negative_notes": [
+            "Pricey\r",
+            "Middling file-transfer performance"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11ax with 6E",
+            "Wi-Fi Speed (Total Rated Throughput)": "AXE7800",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "4",
+            "Number of USB ports": "2",
+            "Number of Antennas": "8",
+            "Number of Bands": "3",
+            "Wireless Networking Security": "WPA2, WPA3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Quality of Service": "Yes",
+            "VPN Client Pre-Installed": "Yes",
+            "Anti-Malware Tools": "Yes",
+            "Wireless Parental Controls": "Yes",
+            "Beamforming": "Yes",
+            "Guest Networking": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 5,
+        "product_name": "TP-Link Archer GE650 BE11000 Tri-Band Wi-Fi 7 Gaming Router",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#tp-link-archer-ge650-be11000-tri-band-wi-fi-7-gaming-router",
+        "brand": "TP-Link",
+        "rating": "4.0",
+        "price": "279.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Reasonably priced\r",
+            "Superb throughput performance\r",
+            "Gamer-friendly features\r",
+            "Lots of multi-gig networking ports\r",
+            "6GHz transmissions"
+        ],
+        "negative_notes": [
+            "Some HomeShield features cost extra\r",
+            "Short 6GHz range"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11be",
+            "Wi-Fi Speed (Total Rated Throughput)": "BE11000",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "4",
+            "Number of USB ports": "2",
+            "Number of Antennas": "4",
+            "Number of Bands": "3",
+            "Wireless Networking Security": "WPA2, WPA3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Quality of Service": "Yes",
+            "VPN Client Pre-Installed": "Yes",
+            "Anti-Malware Tools": "Yes",
+            "Wireless Parental Controls": "Yes",
+            "Beamforming": "Yes",
+            "Guest Networking": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 6,
+        "product_name": "eero Pro 7",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#eero-pro-7",
+        "brand": "Eero",
+        "rating": "4.0",
+        "price": "579.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Easy to install\r",
+            "Supports Thread, Matter, and Zigbee\r",
+            "Uses the 6GHz radio band\r",
+            "Good performance\r",
+            "5GbE networking"
+        ],
+        "negative_notes": [
+            "Parental control and network security software cost extra\r",
+            "No USB ports"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11be",
+            "Wi-Fi Speed (Total Rated Throughput)": "BE10800",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "1 on router, 2 on node",
+            "Number of Antennas": "5",
+            "Number of Bands": "3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Anti-Malware Tools": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 7,
+        "product_name": "eero 6+",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#eero-6-plus",
+        "brand": "Eero",
+        "rating": "4.0",
+        "price": "194.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent performance\r",
+            "Easy to install and manage\r",
+            "Controls home automation devices\r",
+            "Supports 160MHz channels"
+        ],
+        "negative_notes": [
+            "Pricey\r",
+            "Lacks USB connectivity\r",
+            "Some features require a subscription"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11ax",
+            "Wi-Fi Speed (Total Rated Throughput)": "AX3000",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "1 on router, 2 on satellites",
+            "Number of Bands": "2",
+            "Wireless Networking Security": "WPA2, WPA3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Anti-Malware Tools": "Yes",
+            "Wireless Parental Controls": "Yes",
+            "Link Aggregation": "Yes",
+            "Beamforming": "Yes",
+            "Guest Networking": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 8,
+        "product_name": "Wyze Wi-Fi 6E Mesh Router Pro",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#wyze-wi-fi-6e-mesh-router-pro",
+        "brand": "Wyze Labs, Inc.",
+        "rating": "4.0",
+        "price": "148.88",
+        "currency": "USD",
+        "positive_notes": [
+            "Reasonably priced\r",
+            "Wi-Fi 6E support\r",
+            "Strong 5GHz throughput performance\r",
+            "Multi-gig Ethernet and USB connectivity\r",
+            "Built-in network security software\r",
+            "Low-profile nodes"
+        ],
+        "negative_notes": [
+            "Lacks strong parental controls\r",
+            "Limited settings"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11ax with 6E",
+            "Wi-Fi Speed (Total Rated Throughput)": "AX5400",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "1 on main router, 2 on node",
+            "Number of USB ports": "1",
+            "Number of Antennas": "6",
+            "Number of Bands": "3",
+            "Wireless Networking Security": "WPA2, WPA3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Quality of Service": "Yes",
+            "Anti-Malware Tools": "Yes",
+            "Wireless Parental Controls": "Yes",
+            "Beamforming": "Yes",
+            "Guest Networking": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-wireless-routers",
+        "position": 9,
+        "product_name": "Asus ROG Rapture GT6 Wi-Fi 6 Gaming Mesh System",
+        "product_url": "https://www.pcmag.com/picks/the-best-wireless-routers#asus-rog-rapture-gt6-wi-fi-6-gaming-mesh-system",
+        "brand": "Asus",
+        "rating": "4.5",
+        "price": "335.02",
+        "currency": "USD",
+        "positive_notes": [
+            "Multi-gig WAN with strong broadcast signal\r",
+            "Sleek design\r",
+            "Speedy throughput performance\r",
+            "Lots of game-friendly features\r",
+            "Included anti-malware and parental control software"
+        ],
+        "negative_notes": [
+            "Expensive"
+        ],
+        "specifications": {
+            "Wireless Specification": "802.11ax",
+            "Wi-Fi Speed (Total Rated Throughput)": "AX10000",
+            "Number of Wired LAN Ports (Excluding WAN Port)": "3",
+            "Number of USB ports": "1",
+            "Number of Antennas": "9",
+            "Number of Bands": "3",
+            "Wireless Networking Security": "WPA2, WPA3",
+            "MU-MIMO": "Yes",
+            "IPv6 Compatible": "Yes",
+            "Quality of Service": "Yes",
+            "Anti-Malware Tools": "Yes",
+            "Wireless Parental Controls": "Yes",
+            "Beamforming": "Yes",
+            "Guest Networking": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 1,
+        "product_name": "HP LaserJet M209d Printer",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#hp-laserjet-m209d",
+        "brand": "HP",
+        "rating": "4.0",
+        "price": "159.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Better print quality than most lasers in its price range\r",
+            "Front-loading tray for easy refills and paper-type changes\r",
+            "150-sheet capacity\r",
+            "Automatic duplex (two-sided) printing"
+        ],
+        "negative_notes": [
+            "No bypass paper feed or optional additional trays\r",
+            "No Wi-Fi or Ethernet\r",
+            "Does not support mobile printing"
+        ],
+        "specifications": {
+            "Type": "Printer Only",
+            "Color or Monochrome": "Monochrome",
+            "Printing Technology": "Laser",
+            "Connection Type": "USB",
+            "Maximum Standard Paper Size": "Legal",
+            "Number of Ink Colors": "1",
+            "Number of Ink Cartridges/Tanks": "1",
+            "Rated Speed at Default Settings (Color)": "NA",
+            "Rated Speed at Default Settings (Mono)": "30 ppm",
+            "Monthly Duty Cycle (Recommended)": "200 - 2000",
+            "Monthly Duty Cycle (Maximum)": "20,000 pages per month",
+            "Printer Input Capacity": "150",
+            "Cost Per Page (Monochrome)": "3.7 cents",
+            "Cost Per Page (Color)": "NA",
+            "Print Duplexing": "Yes",
+            "Scanner Type": "N/A",
+            "Maximum Scan Area": "N/A",
+            "Scanner Optical Resolution": "N/A",
+            "Standalone Copier and Fax": "N/A"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 2,
+        "product_name": "Epson EcoTank ET-2980",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#epson-ecotank-et-2980",
+        "brand": "Epson",
+        "rating": "4.0",
+        "price": "229.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Prints, scans, and copies\r",
+            "Low running costs\r",
+            "Automatic print duplexing\r",
+            "Supports mobile printing and scanning\r",
+            "USB and Wi-Fi connectivity"
+        ],
+        "negative_notes": [
+            "Scanning limited to flatbed only\r",
+            "Only one paper tray and a 100-page capacity\r",
+            "No Ethernet port"
+        ],
+        "specifications": {
+            "Type": "All-in-one",
+            "Color or Monochrome": "Color",
+            "Printing Technology": "Inkjet",
+            "Connection Type": "USB, Wi-Fi, Wi-Fi Direct",
+            "Maximum Standard Paper Size": "Legal",
+            "Number of Ink Colors": "4",
+            "Number of Ink Cartridges/Tanks": "4",
+            "Rated Speed at Default Settings (Color)": "8 ppm",
+            "Rated Speed at Default Settings (Mono)": "15 ppm",
+            "Monthly Duty Cycle (Recommended)": "800",
+            "Monthly Duty Cycle (Maximum)": "5000 pages per month",
+            "Printer Input Capacity": "100",
+            "Cost Per Page (Monochrome)": "0.26",
+            "Cost Per Page (Color)": "0.95",
+            "Print Duplexing": "Yes",
+            "Scanner Type": "Flatbed",
+            "Maximum Scan Area": "8.5\" x 11.7\"",
+            "Scanner Optical Resolution": "1,200 by 1,200 pixels per inch",
+            "Standalone Copier and Fax": "Copier"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 3,
+        "product_name": "Epson EcoTank ET-3950",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#epson-ecotank-et-3950",
+        "brand": "Epson",
+        "rating": "4.0",
+        "price": "354.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Supports printing, scanning, and copying\r",
+            "Low running cost \r",
+            "Automatic duplex (two-sided) printing and scanning\r",
+            "Robust mobile printing and scanning features"
+        ],
+        "negative_notes": [
+            "Duplex scanning uses a reversing ADF rather than a single-pass ADF\r",
+            "Only one paper input tray"
+        ],
+        "specifications": {
+            "Type": "All-in-one",
+            "Color or Monochrome": "Color",
+            "Printing Technology": "Inkjet",
+            "Connection Type": "Ethernet, Wi-Fi, USB, Wi-Fi Direct",
+            "Maximum Standard Paper Size": "Legal",
+            "Number of Ink Colors": "4",
+            "Number of Ink Cartridges/Tanks": "4",
+            "Rated Speed at Default Settings (Color)": "9 ppm",
+            "Rated Speed at Default Settings (Mono)": "18 ppm",
+            "Monthly Duty Cycle (Recommended)": "1,600 pages",
+            "Monthly Duty Cycle (Maximum)": "10,000 pages",
+            "Printer Input Capacity": "250 pages",
+            "Cost Per Page (Monochrome)": "0.29 cent",
+            "Cost Per Page (Color)": "1.1 cents",
+            "Print Duplexing": "Yes",
+            "Automatic Document Feeder": "Yes",
+            "Scanner Type": "Flatbed with 30-page RADF",
+            "Duplexing Scans": "Yes",
+            "Maximum Scan Area": "Legal",
+            "Scanner Optical Resolution": "1,200 by 1,200 pixels per inch",
+            "Standalone Copier and Fax": "Copier"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 4,
+        "product_name": "Epson EcoTank Pro ET-5850",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#epson-ecotank-pro-et-5850",
+        "brand": "Epson",
+        "rating": "4.5",
+        "price": "799.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Very low running costs\r",
+            "Terrific print quality\r",
+            "Auto-duplexing ADF\r",
+            "PrecisionCore 4S printhead\r",
+            "Excellent mobile connectivity options\r",
+            "Two-year warranty with registration"
+        ],
+        "negative_notes": [
+            "High initial purchase price"
+        ],
+        "specifications": {
+            "Type": "All-in-one",
+            "Color or Monochrome": "Color",
+            "Printing Technology": "Inkjet",
+            "Connection Type": "Wireless, Ethernet, USB, Bluetooth",
+            "Maximum Standard Paper Size": "Legal",
+            "Number of Ink Colors": "4",
+            "Number of Ink Cartridges/Tanks": "4",
+            "Rated Speed at Default Settings (Color)": "25 ppm",
+            "Rated Speed at Default Settings (Mono)": "25 ppm",
+            "Monthly Duty Cycle (Recommended)": "3,300",
+            "Monthly Duty Cycle (Maximum)": "66,000 pages per month",
+            "LCD Preview Screen": "Yes",
+            "Printer Input Capacity": "550",
+            "Cost Per Page (Monochrome)": "2 cents",
+            "Cost Per Page (Color)": "2 cents",
+            "Print Duplexing": "Yes",
+            "Automatic Document Feeder": "Yes",
+            "Scanner Type": "Flatbed with ADF (Standard or Optional)",
+            "Duplexing Scans": "Yes",
+            "Maximum Scan Area": "Legal",
+            "Scanner Optical Resolution": "1,200 by 2,400 pixels per inch",
+            "Standalone Copier and Fax": "Fax, Copier"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 5,
+        "product_name": "Brother MFC-L3780CDW",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#brother-mfc-l3780cdw",
+        "brand": "Brother",
+        "rating": "4.5",
+        "price": "569.98",
+        "currency": "USD",
+        "positive_notes": [
+            "Prints, scans, copies, and faxes\r",
+            "Relatively fast\r",
+            "Competitive toner costs\r",
+            "Excellent print, copy, and scan quality\r",
+            "50-page single-pass auto-duplexing ADF\r",
+            "Wide range of wireless connection options, including NFC"
+        ],
+        "negative_notes": [
+            "Modest 30-sheet multipurpose tray"
+        ],
+        "specifications": {
+            "Type": "All-in-one",
+            "Color or Monochrome": "Color",
+            "Printing Technology": "LED (Laser Class)",
+            "Connection Type": "Wi-Fi, Ethernet, USB, Bluetooth, Wi-Fi Direct",
+            "Maximum Standard Paper Size": "Legal",
+            "Number of Ink Colors": "4",
+            "Number of Ink Cartridges/Tanks": "4",
+            "Direct Printing From USB Thumb Drives": "Yes",
+            "Rated Speed at Default Settings (Color)": "31 ppm",
+            "Rated Speed at Default Settings (Mono)": "31 ppm",
+            "Monthly Duty Cycle (Recommended)": "4,000",
+            "Monthly Duty Cycle (Maximum)": "50,000 pages per month",
+            "Printer Input Capacity": "250",
+            "Cost Per Page (Monochrome)": "2.3 cents",
+            "Cost Per Page (Color)": "12.3 cents",
+            "Print Duplexing": "Yes",
+            "Automatic Document Feeder": "Yes",
+            "Scanner Type": "Flatbed with ADF",
+            "Duplexing Scans": "Yes",
+            "Maximum Scan Area": "Legal",
+            "Scanner Optical Resolution": "1,200 by 1,200 pixels per inch",
+            "Standalone Copier and Fax": "Copier, Fax"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 6,
+        "product_name": "Brother MFC-L2900DW XL",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#brother-mfc-l2900dw-xl",
+        "brand": "Brother",
+        "rating": "4.0",
+        "price": "329.98",
+        "currency": "USD",
+        "positive_notes": [
+            "Prints, scans, copies, and faxes\r",
+            "250-sheet paper tray; single-sheet manual feed\r",
+            "50-sheet automatic document feeder\r",
+            "Automatic duplex printing; single-pass duplexing for scanning\r",
+            "Compact size suitable for small offices or personal printing"
+        ],
+        "negative_notes": [
+            "Separate imaging unit requires costly replacement\r",
+            "No option for additional paper trays"
+        ],
+        "specifications": {
+            "Type": "All-in-one",
+            "Color or Monochrome": "Monochrome",
+            "Printing Technology": "Laser",
+            "Connection Type": "Ethernet, USB, Wi-Fi, Wi-Fi Direct",
+            "Maximum Standard Paper Size": "Legal",
+            "Number of Ink Colors": "1",
+            "Number of Ink Cartridges/Tanks": "1",
+            "Rated Speed at Default Settings (Color)": "NA",
+            "Rated Speed at Default Settings (Mono)": "36 ppm",
+            "Monthly Duty Cycle (Recommended)": "2,500",
+            "Monthly Duty Cycle (Maximum)": "35,000 pages per month",
+            "Printer Input Capacity": "250 + 1",
+            "Cost Per Page (Monochrome)": "2.5 cents",
+            "Cost Per Page (Color)": "NA",
+            "Print Duplexing": "Yes",
+            "Automatic Document Feeder": "Yes",
+            "Scanner Type": "Flatbed with 50-sheet DADF",
+            "Duplexing Scans": "Yes",
+            "Maximum Scan Area": "Legal",
+            "Scanner Optical Resolution": "1,200 by 1,200 pixels per inch",
+            "Standalone Copier and Fax": "Copier, Fax"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 7,
+        "product_name": "Epson Expression Photo XP-8800 Wireless Color All-in-One Printer",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#epson-expression-photo-xp-8800-wireless-color-all-in-one",
+        "brand": "Epson",
+        "rating": "4.0",
+        "price": "279.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Prints, scans, and copies\r",
+            "Mobile printing support\r",
+            "Prints from and scans to USB memory and SD cards\r",
+            "Two paper trays and automatic print duplexing (two-sided printing)"
+        ],
+        "negative_notes": [
+            "No automatic document feeder\r",
+            "Scans up to letter and A4 size only\r",
+            "Lackluster quality when copying photos"
+        ],
+        "specifications": {
+            "Type": "All-in-one",
+            "Color or Monochrome": "Color",
+            "Printing Technology": "Inkjet",
+            "Connection Type": "USB, Wi-Fi, Wi-Fi Direct",
+            "Maximum Standard Paper Size": "Legal",
+            "Number of Ink Colors": "6",
+            "Number of Ink Cartridges/Tanks": "6",
+            "Direct Printing From Media Cards": "Yes",
+            "Direct Printing From USB Thumb Drives": "Yes",
+            "Rated Speed at Default Settings (Color)": "9 ppm",
+            "Rated Speed at Default Settings (Mono)": "9.5 ppm",
+            "Monthly Duty Cycle (Recommended)": "Not rated",
+            "Monthly Duty Cycle (Maximum)": "Not rated",
+            "LCD Preview Screen": "Yes",
+            "Printer Input Capacity": "100+1+20 (photo paper only); 1 disc",
+            "Cost Per Page (Monochrome)": "4.6 cents",
+            "Cost Per Page (Color)": "17.8 cents",
+            "Print Duplexing": "Yes",
+            "Scanner Type": "Flatbed",
+            "Maximum Scan Area": "8.5\" x 11.7\"",
+            "Scanner Optical Resolution": "1,200 x 1,200 ppi",
+            "Standalone Copier and Fax": "Copier"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 8,
+        "product_name": "Canon Selphy QX20",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#canon-selphy-qx20",
+        "brand": "Canon",
+        "rating": "4.0",
+        "price": "189.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Dye-sub technology delivers high-quality, long-lasting prints\r",
+            "Supports borders, rounded borders, and three-sided borderless printing\r",
+            "Prints on both square (2.7-by-2.7-inch) and card-size (2.1-by-3.3-inch) media\r",
+            "Prints from Android and iOS devices via Wi-Fi\r",
+            "Easy-to-use app"
+        ],
+        "negative_notes": [
+            "Prints' peel-off backing can be frustrating to remove\r",
+            "Fully borderless printing not supported"
+        ],
+        "specifications": {
+            "Type": "Printer Only",
+            "Color or Monochrome": "4-pass color",
+            "Printing Technology": "Dye Sub",
+            "Connection Type": "Wireless",
+            "Maximum Standard Paper Size": "Wallet-size",
+            "Number of Ink Colors": "3",
+            "Number of Ink Cartridges/Tanks": "1",
+            "Rated Speed at Default Settings (Color)": "1 print per 40 seconds",
+            "Rated Speed at Default Settings (Mono)": "1 print per 40 seconds",
+            "Monthly Duty Cycle (Recommended)": "Not rated",
+            "Monthly Duty Cycle (Maximum)": "Not rated",
+            "Printer Input Capacity": "10",
+            "Cost Per Page (Monochrome)": "68.3 or 75 cents",
+            "Cost Per Page (Color)": "68.3 or 76 cents",
+            "Scanner Type": "N/A",
+            "Maximum Scan Area": "N/A",
+            "Scanner Optical Resolution": "N/A",
+            "Standalone Copier and Fax": "N/A"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 9,
+        "product_name": "Brother PocketJet PJ883",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#brother-pocketjet-pj883",
+        "brand": "Brother",
+        "rating": "4.0",
+        "price": "520.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Smaller and lighter than mobile inkjets\r",
+            "Surprisingly good output quality\r",
+            "Prints via USB, Wi-Fi, Wi-Fi Direct, and Bluetooth\r",
+            "Thermal paper eliminates any need for ink"
+        ],
+        "negative_notes": [
+            "Pricey\r",
+            "Monochrome printing only"
+        ],
+        "specifications": {
+            "Type": "Printer Only",
+            "Color or Monochrome": "Monochrome",
+            "Printing Technology": "Thermal",
+            "Connection Type": "USB-C, Bluetooth, Wi-Fi, Wi-Fi Direct, NFC",
+            "Maximum Standard Paper Size": "Legal",
+            "Number of Ink Colors": "1",
+            "Rated Speed at Default Settings (Color)": "N/A",
+            "Rated Speed at Default Settings (Mono)": "13.5ppm",
+            "Monthly Duty Cycle (Recommended)": "Not rated",
+            "Monthly Duty Cycle (Maximum)": "Not rated",
+            "Printer Input Capacity": "1",
+            "Cost Per Page (Monochrome)": "6 to 9 cents per page",
+            "Cost Per Page (Color)": "N/A",
+            "Scanner Type": "N/A",
+            "Maximum Scan Area": "N/A",
+            "Scanner Optical Resolution": "N/A",
+            "Standalone Copier and Fax": "N/A"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-printers",
+        "position": 10,
+        "product_name": "Epson LabelWorks LW-PX300",
+        "product_url": "https://www.pcmag.com/picks/the-best-printers#epson-labelworks-lw-px300",
+        "brand": "Epson",
+        "rating": "4.0",
+        "price": "59.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Affordable, industrial-style labeling",
+            "Easy-to-use handheld design with QWERTY keyboard",
+            "Tape choices include plastic, vinyl, magnetic, and fluorescent up to 18mm",
+            "Saves up to 50 labels in memory for easy reprinting",
+            "Lifetime warranty"
+        ],
+        "negative_notes": [
+            "Noticeably slow print speed",
+            "Doesn't connect to a PC or mobile device for printing",
+            "Batteries not included"
+        ],
+        "specifications": {
+            "Type": "Printer Only",
+            "Color or Monochrome": "Monochrome",
+            "Printing Technology": "Thermal (Plastic Labels)",
+            "Connection Type": "None",
+            "Maximum Standard Paper Size": "18mm roll",
+            "Number of Ink Colors": "1",
+            "Rated Speed at Default Settings (Color)": "N/A",
+            "Rated Speed at Default Settings (Mono)": "6 mm / 0.24 inches per second",
+            "Monthly Duty Cycle (Recommended)": "Not rated",
+            "Monthly Duty Cycle (Maximum)": "Not rated",
+            "LCD Preview Screen": "Yes",
+            "Printer Input Capacity": "1 cartridge roll; sizes up to 30 feet",
+            "Cost Per Page (Monochrome)": "varies with width and label length",
+            "Cost Per Page (Color)": "N/A",
+            "Scanner Type": "N/A",
+            "Maximum Scan Area": "N/A",
+            "Scanner Optical Resolution": "N/A",
+            "Standalone Copier and Fax": "N/A"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 1,
+        "product_name": "HP Series 7 Pro 34 inch WQHD Conferencing Monitor (734pm)",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#hp-series-7-pro-34-inch-wqhd-conferencing-monitor-734pm",
+        "brand": "HP",
+        "rating": "4.0",
+        "price": "870.00",
+        "currency": "USD",
+        "positive_notes": [
+            "5MP Poly Studio AI webcam\r",
+            "Thunderbolt 4 in (with 100W power delivery) and out ports, plus DisplayPort out for monitor daisy-chaining\r",
+            "Ethernet jack and USB hub\r",
+            "Great sRGB and DCI-P3 color coverage, and excellent color accuracy\r",
+            "120Hz refresh rate and AMD FreeSync Premium support"
+        ],
+        "negative_notes": [
+            "A bit pricey\r",
+            "Pixel density low for dedicated creative work"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "34.1 inches",
+            "Native Resolution": "3440 by 1440",
+            "Aspect Ratio": "21:9",
+            "Screen Technology": "IPS Black",
+            "Rated Screen Luminance": "400 nits",
+            "Rated Contrast Ratio": "2000:1",
+            "Pixel Refresh Rate": "120 Hz",
+            "Adaptive Sync": "AMD FreeSync Premium",
+            "Video Inputs": "HDMI, DisplayPort, Thunderbolt 4, USB-C",
+            "USB Ports (Excluding Upstream)": "6",
+            "VESA DisplayHDR Level": "DisplayHDR 400",
+            "Dimensions (HWD)": "14.3 by 32 by 4.7 inches",
+            "Weight": "25 lbs",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Warranty (Parts/Labor)": "3 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 2,
+        "product_name": "BenQ GW2486TC",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#benq-gw2486tc",
+        "brand": "BenQ",
+        "rating": "4.5",
+        "price": "169.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Full sRGB color coverage\r",
+            "Supports height, tilt, swivel, and pivot adjustment\r",
+            "Good contrast ratio for an IPS monitor\r",
+            "Generous port selection\r",
+            "100Hz refresh rate"
+        ],
+        "negative_notes": [
+            "Awkward OSD control buttons instead of mini-joystick controller\r",
+            "Modest resolution and brightness"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "23.8 inches",
+            "Native Resolution": "1920 by 1080",
+            "Aspect Ratio": "16:9",
+            "Screen Technology": "IPS",
+            "Rated Screen Luminance": "250 nits",
+            "Rated Contrast Ratio": "1300:1",
+            "Pixel Refresh Rate": "100 Hz",
+            "Adaptive Sync": "NA",
+            "Video Inputs": "HDMI, USB-C, DisplayPort (2)",
+            "USB Ports (Excluding Upstream)": "2",
+            "VESA DisplayHDR Level": "NA",
+            "Dimensions (HWD)": "19.7 by 21.3 by 7.3 inches",
+            "Weight": "13.7 lb",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Landscape/Portrait Pivot": "Yes",
+            "Warranty (Parts/Labor)": "3 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 3,
+        "product_name": "HP Omen Transcend 32 OLED",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#hp-omen-transcend-32-oled",
+        "brand": "HP",
+        "rating": "4.5",
+        "price": "899.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent color range\r",
+            "Stylish design with RGB lighting\r",
+            "Wide I/O port variety\r",
+            "Great sound from built-in speakers"
+        ],
+        "negative_notes": [
+            "Expensive\r",
+            "Massive power brick"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "32 inches",
+            "Native Resolution": "3840 by 2160",
+            "Aspect Ratio": "16:9",
+            "Screen Technology": "QD-OLED",
+            "Rated Screen Luminance": "250 nits",
+            "Rated Contrast Ratio": "1,500,000:1",
+            "Pixel Refresh Rate": "240 Hz",
+            "Adaptive Sync": "VESA Adaptive Sync",
+            "Video Inputs": "HDMI, DisplayPort, USB-C",
+            "USB Ports (Excluding Upstream)": "6",
+            "VESA DisplayHDR Level": "DisplayHDR True Black 400",
+            "Dimensions (HWD)": "24.4 by 28.3 by 9.5 inches",
+            "Weight": "19.4 lbs",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Landscape/Portrait Pivot": "Yes",
+            "Warranty (Parts/Labor)": "3 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 4,
+        "product_name": "Asus TUF Gaming VG27AQL3A",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#asus-tuf-gaming-vg27aql3a",
+        "brand": "Asus",
+        "rating": "4.0",
+        "price": "244.81",
+        "currency": "USD",
+        "positive_notes": [
+            "Relatively affordable\r",
+            "Excellent color accuracy\r",
+            "Support for AMD FreeSync Premium \r",
+            "Nvidia G-Sync Compatible"
+        ],
+        "negative_notes": [
+            "Poor audio quality from built-in speakers\r",
+            "Not the most handsome monitor"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "27 inches",
+            "Native Resolution": "2,560 by 1,440",
+            "Aspect Ratio": "16:9",
+            "Screen Technology": "Fast IPS (FIPS)",
+            "Rated Screen Luminance": "350 nits",
+            "Rated Contrast Ratio": "1,000:1",
+            "Pixel Refresh Rate": "180 Hz",
+            "Adaptive Sync": "AMD FreeSync Premium, Nvidia G-Sync Compatible",
+            "Video Inputs": "DisplayPort, HDMI (2)",
+            "USB Ports (Excluding Upstream)": "1",
+            "VESA DisplayHDR Level": "DisplayHDR 400",
+            "Dimensions (HWD)": "21 by 24.2 by 8.5 inches",
+            "Weight": "15.2 lbs",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Landscape/Portrait Pivot": "Yes",
+            "Warranty (Parts/Labor)": "3 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 5,
+        "product_name": "HP E45c G5 DQHD Curved Monitor",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#hp-e45c-g5-dqhd-curved-monitor",
+        "brand": "HP",
+        "rating": "4.5",
+        "price": "999",
+        "currency": "USD",
+        "positive_notes": [
+            "Bright\r",
+            "Full sRGB color coverage\r",
+            "Two USB-C ports provide up to 100W USB power delivery\r",
+            "USB-A hub\r",
+            "165Hz refresh rate\r",
+            "Unique software, including KVM functionality\r",
+            "Intuitive mini joystick controller"
+        ],
+        "negative_notes": [
+            "No webcam"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "44.5 inches",
+            "Native Resolution": "5120 by 1440",
+            "Aspect Ratio": "32:9",
+            "Screen Technology": "VA",
+            "Rated Screen Luminance": "400 nits",
+            "Rated Contrast Ratio": "3,000:1",
+            "Pixel Refresh Rate": "165 Hz",
+            "Adaptive Sync": "AMD FreeSync",
+            "Video Inputs": "DisplayPort, HDMI, USB-C (2)",
+            "USB Ports (Excluding Upstream)": "4",
+            "VESA DisplayHDR Level": "N/A",
+            "Dimensions (HWD)": "20.5 by 42.7 by 12.1 inches",
+            "Weight": "32 lbs",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Warranty (Parts/Labor)": "3 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 6,
+        "product_name": "MSI MPG 271QR QD-OLED X50",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#msi-mpg-271qr-qd-oled-x50",
+        "brand": "MSI",
+        "rating": "4.5",
+        "price": "799.99",
+        "currency": "USD",
+        "positive_notes": [
+            "500Hz peak refresh rate and low tested input lag\r",
+            "Impressive color range across multiple color spaces\r",
+            "Features both DisplayPort 2.1 and HDMI 2.1 inputs\r",
+            "Outstanding HDR implementation\r",
+            "Extra-adjustable stand"
+        ],
+        "negative_notes": [
+            "Cabinet is a little plain\r",
+            "AI features may have only niche appeal"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "27 inches",
+            "Native Resolution": "2560 by 1440",
+            "Aspect Ratio": "16:9",
+            "Screen Technology": "OLED",
+            "Rated Screen Luminance": "300 nits",
+            "Rated Contrast Ratio": "1,500,000:1",
+            "Pixel Refresh Rate": "500 Hz",
+            "Adaptive Sync": "AMD FreeSync Premium Pro, Nvidia G-Sync Compatible",
+            "Video Inputs": "DisplayPort 2.1, HDMI 2.1 (2), USB-C",
+            "USB Ports (Excluding Upstream)": "2",
+            "VESA DisplayHDR Level": "DisplayHDR 500",
+            "Dimensions (HWD)": "16.4 by 23.9 by 9.5 inches",
+            "Weight": "18.5 lbs",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Landscape/Portrait Pivot": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 7,
+        "product_name": "HP Series 5 Pro 14” WQXGA Portable Monitor (514pn)",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#hp-series-5-pro-14-inch-wqxga-portable-monitor-514pn",
+        "brand": "HP",
+        "rating": "4.5",
+        "price": "339.00",
+        "currency": "USD",
+        "positive_notes": [
+            "High-resolution 16:10 panel\r",
+            "One of the brightest portable monitors we've tested\r",
+            "Excellent contrast\r",
+            "Full sRGB, Adobe RGB, and DCI-P3 color coverage\r",
+            "Thin, lightweight, sleek aluminum frame\r",
+            "Sturdy fold-out kickstand"
+        ],
+        "negative_notes": [
+            "Lacks a protective sleeve for travel\r",
+            "Limited to USB-C connectivity"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "14 inches",
+            "Native Resolution": "2560 by 1600",
+            "Aspect Ratio": "16:10",
+            "Screen Technology": "IPS Black plus Neo:LED",
+            "Rated Screen Luminance": "400 nits",
+            "Rated Contrast Ratio": "2000:1",
+            "Pixel Refresh Rate": "75 Hz",
+            "Adaptive Sync": "NA",
+            "Video Inputs": "USB-C (2)",
+            "VESA DisplayHDR Level": "NA",
+            "Dimensions (HWD)": "8.2 by 12.6 by 0.35 inches",
+            "Weight": "1.4 lbs",
+            "Tilting Stand?": "Yes",
+            "Landscape/Portrait Pivot": "Yes",
+            "Warranty (Parts/Labor)": "3 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 8,
+        "product_name": "Samsung Smart Monitor M9 (M90SF)",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#samsung-smart-monitor-m9-m90sf",
+        "brand": "Samsung",
+        "rating": "4.0",
+        "price": "1599.99",
+        "currency": "USD",
+        "positive_notes": [
+            "32-inch 4K OLED screen\r",
+            "165Hz refresh rate and adaptive sync compatibility\r",
+            "Integrates Samsung TV Plus and Xbox Game Pass\r",
+            "Above-grade built-in speakers\r",
+            "4K webcam\r",
+            "SmartThings integration enables control of smart-home devices"
+        ],
+        "negative_notes": [
+            "Pricey for a 32-inch panel\r",
+            "Light on ports"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "32 inches",
+            "Native Resolution": "3840 by 2160",
+            "Aspect Ratio": "16:9",
+            "Screen Technology": "OLED",
+            "Rated Screen Luminance": "250 nits",
+            "Rated Contrast Ratio": "1,000,000:1",
+            "Pixel Refresh Rate": "165 Hz",
+            "Adaptive Sync": "AMD FreeSync",
+            "Video Inputs": "HDMI, DisplayPort, USB-C",
+            "USB Ports (Excluding Upstream)": "2",
+            "VESA DisplayHDR Level": "DisplayHDR True Black 400",
+            "Dimensions (HWD)": "23.7 by 28.2 by 7.8 inches",
+            "Weight": "8.4 lbs",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Landscape/Portrait Pivot": "Yes",
+            "Warranty (Parts/Labor)": "3 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 9,
+        "product_name": "Dell 24 Touch USB-C Hub Monitor (P2424HT)",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#dell-24-touch-usb-c-hub-monitor-p2424ht",
+        "brand": "Dell",
+        "rating": "4.0",
+        "price": "424.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Responsive touch screen\r",
+            "Articulating stand\r",
+            "Ethernet connectivity\r",
+            "USB hub\r",
+            "90-watt power delivery\r",
+            "Bright, with excellent contrast and full sRGB color coverage"
+        ],
+        "negative_notes": [
+            "Limited to full HD (no 4K option)\r",
+            "Lacks stylus for touch screen"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "23.8 inches",
+            "Native Resolution": "1920 by 1080",
+            "Aspect Ratio": "16:9",
+            "Screen Technology": "IPS",
+            "Rated Screen Luminance": "300 nits",
+            "Rated Contrast Ratio": "1,000:1",
+            "Pixel Refresh Rate": "60 Hz",
+            "Adaptive Sync": "NA",
+            "Video Inputs": "DisplayPort, HDMI, USB-C",
+            "USB Ports (Excluding Upstream)": "4",
+            "VESA DisplayHDR Level": "N/A",
+            "Dimensions (HWD)": "12.6 by 21.2 by 9.8 inches",
+            "Weight": "17.3 lbs",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Warranty (Parts/Labor)": "3 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-computer-monitors",
+        "position": 10,
+        "product_name": "Wacom Cintiq Pro 27",
+        "product_url": "https://www.pcmag.com/picks/the-best-computer-monitors#wacom-cintiq-pro-27",
+        "brand": "Wacom Technology Corporation",
+        "rating": "4.5",
+        "price": "3499.95",
+        "currency": "USD",
+        "positive_notes": [
+            "Fantastic resolution and color\r",
+            "Highly accurate stylus and screen interaction\r",
+            "Useful customizable controls on both display and stylus\r",
+            "Stylus ships with custom grips, replacement nibs\r",
+            "Well-designed app"
+        ],
+        "negative_notes": [
+            "Expensive, even without the stand\r",
+            "Huge and heavy"
+        ],
+        "specifications": {
+            "Panel Size (Corner-to-Corner)": "26.9 inches",
+            "Native Resolution": "3840 by 2160",
+            "Aspect Ratio": "16:9",
+            "Screen Technology": "IPS",
+            "Rated Screen Luminance": "400 nits",
+            "Rated Contrast Ratio": "1,000:1",
+            "Pixel Refresh Rate": "120 Hz",
+            "Adaptive Sync": "N/A",
+            "Video Inputs": "HDMI, mini DisplayPort, USB-C, USB",
+            "USB Ports (Excluding Upstream)": "2",
+            "VESA DisplayHDR Level": "N/A",
+            "Dimensions (HWD)": "14.9 by 25.1 by 1.2 inches",
+            "Weight": "15.9 lbs",
+            "Height-Adjustable Stand?": "Yes",
+            "Tilting Stand?": "Yes",
+            "Swiveling Stand?": "Yes",
+            "Landscape/Portrait Pivot": "Yes",
+            "Warranty (Parts/Labor)": "2 years"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 1,
+        "product_name": "Fujifilm X100VI",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#fujifilm-x100vi",
+        "brand": "Fujifilm",
+        "rating": "5.0",
+        "price": "2389.95",
+        "currency": "USD",
+        "positive_notes": [
+            "Stunning retro industrial design\r",
+            "Magnesium and aluminum build materials\r",
+            "Clever optical-electronic hybrid viewfinder\r",
+            "Stabilized 40MP image sensor with digital zoom\r",
+            "Wide-aperture prime lens with built-in ND filter\r",
+            "Robust, dial-driven controls\r",
+            "Light, carry-friendly frame"
+        ],
+        "negative_notes": [
+            "Requires accessories for full weather protection"
+        ],
+        "specifications": {
+            "Dimensions": "2.9 by 5.0 by 2.2 inches",
+            "Weight": "1.2 lb",
+            "Type": "Compact",
+            "Sensor Resolution": "40 MP",
+            "Sensor Type": "X-Trans BSI CMOS",
+            "Sensor Size": "APS-C",
+            "Memory Card Slots": "1",
+            "Memory Card Format": "SDXC (UHS-I)",
+            "Battery Type": "Fujifilm NP-W126S",
+            "Minimum ISO": "64",
+            "Maximum ISO": "51200",
+            "35mm Equivalent (Wide)": "35 mm",
+            "Stabilization": "5-Axis IBIS",
+            "Display Size": "3.0 inches",
+            "Display Resolution": "1.62 million dots",
+            "Touch Screen": "Yes",
+            "Viewfinder Type": "Hybrid",
+            "EVF Resolution": "3.69 million dots",
+            "Connectivity": "Bluetooth, Wi-Fi, USB-C, Microphone (2.5mm)",
+            "Video Resolution": "6.2K",
+            "HDMI Output": "Yes",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 2,
+        "product_name": "Nikon Z5II",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#nikon-z5ii",
+        "brand": "Nikon",
+        "rating": "4.5",
+        "price": "1596.95",
+        "currency": "USD",
+        "positive_notes": [
+            "Stabilized full-frame image sensor\r",
+            "Large, sharp OLED viewfinder\r",
+            "Up to 14fps Raw capture with 3D Tracking focus\r",
+            "Dust- and splash-resistant construction\r",
+            "Dual memory card slots for redundant recording\r",
+            "Records N-Raw video to SDXC cards"
+        ],
+        "negative_notes": [
+            "Middle of the road battery life"
+        ],
+        "specifications": {
+            "Dimensions": "4.0 by 5.3 by 2.8 inches",
+            "Weight": "1.5 lb",
+            "Type": "Mirrorless",
+            "Sensor Resolution": "24.5 MP",
+            "Sensor Type": "BSI CMOS",
+            "Sensor Size": "Full-Frame",
+            "Lens Mount": "Nikon Z",
+            "Memory Card Slots": "2",
+            "Memory Card Format": "SDXC (UHS-II)",
+            "Battery Type": "Nikon EN-EL15c",
+            "Minimum ISO": "50",
+            "Maximum ISO": "204800",
+            "Stabilization": "5-Axis IBIS",
+            "Display Size": "3.2 inches",
+            "Display Resolution": "2.1 million dots",
+            "Touch Screen": "Yes",
+            "Viewfinder Type": "EVF",
+            "Viewfinder Magnification": "0.8x",
+            "EVF Resolution": "3.7 million dots",
+            "Connectivity": "Wi-Fi, micro HDMI, USB-C, Bluetooth, Microphone (3.5mm), Headphone (3.5mm)",
+            "Video Resolution": "4K",
+            "HDMI Output": "4:2:2 12-bit",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 3,
+        "product_name": "Sony a7 V",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#sony-a7-v",
+        "brand": "Sony",
+        "rating": "4.5",
+        "price": "2899.99",
+        "currency": "USD",
+        "positive_notes": [
+            "33MP full-frame sensor leaves room for cropping\r",
+            "Large EVF and dual articulating rear screen\r",
+            "30fps tracking at 14-bit Raw with pre-capture mode\r",
+            "Robust subject detection with class-leading focus tracking\r",
+            "Full-width 4K60 video and Super35 4K120 slow motion\r",
+            "Works with CFe and SDXC memory cards\r",
+            "Outstanding battery life"
+        ],
+        "negative_notes": [
+            "Video features lag behind competitors"
+        ],
+        "specifications": {
+            "Dimensions": "3.8 by 5.1 by 3.2 inches",
+            "Weight": "1.5 lb",
+            "Type": "Mirrorless",
+            "Sensor Resolution": "33 MP",
+            "Sensor Type": "Partially Stacked BSI CMOS",
+            "Sensor Size": "Full-Frame",
+            "Lens Mount": "Sony E",
+            "Memory Card Slots": "2",
+            "Memory Card Format": "SDXC (UHS-II), CFexpress (Type A)",
+            "Battery Type": "Sony NP-FZ100",
+            "Minimum ISO": "50",
+            "Maximum ISO": "204800",
+            "Stabilization": "5-Axis IBIS",
+            "Display Size": "3.2 inches",
+            "Display Resolution": "2.1 million dots",
+            "Touch Screen": "Yes",
+            "Viewfinder Type": "EVF",
+            "Viewfinder Magnification": "0.78x",
+            "EVF Resolution": "3.7 million dots",
+            "Connectivity": "Wi-Fi, Microphone (3.5mm), Headphone (3.5mm), USB-C, HDMI",
+            "Video Resolution": "4K",
+            "HDMI Output": "4:2:2 10-bit",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 4,
+        "product_name": "Sony a7R VI",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#sony-a7r-vi",
+        "brand": "Sony",
+        "rating": "4.5",
+        "price": "4499.99",
+        "currency": "USD",
+        "positive_notes": [
+            "66MP Stacked CMOS sensor\r",
+            "Up to 30fps drive with focus tracking\r",
+            "8K30 and 4K120 video with 10-bit color\r",
+            "Smart, reliable subject detection\r",
+            "Largest, brightest viewfinder in a full-frame camera\r",
+            "Class-leading battery life"
+        ],
+        "negative_notes": [
+            "Large file sizes\r",
+            "Rear LCD pales in comparison with EVF"
+        ],
+        "specifications": {
+            "Dimensions": "3.8 by 5.2 by 3.3 inches",
+            "Weight": "1.6 lb",
+            "Type": "Mirrorless",
+            "Sensor Resolution": "66 MP",
+            "Sensor Type": "Stacked CMOS",
+            "Sensor Size": "Full-Frame",
+            "Lens Mount": "Sony E",
+            "Memory Card Slots": "2",
+            "Memory Card Format": "CFexpress (Type A), SDXC (UHS-II)",
+            "Battery Type": "Sony NP-SA100",
+            "Minimum ISO": "50",
+            "Maximum ISO": "102400",
+            "Stabilization": "5-Axis IBIS",
+            "Display Size": "3.2 inches",
+            "Display Resolution": "2.1 million dots",
+            "Touch Screen": "Yes",
+            "Viewfinder Type": "EVF",
+            "Viewfinder Magnification": "0.90x",
+            "EVF Resolution": "9.44 million dots",
+            "Connectivity": "Microphone (3.5mm), Headphone (3.5mm), Bluetooth, PC Sync, HDMI, USB-C",
+            "Video Resolution": "8K",
+            "HDMI Output": "4:2:2 12-bit",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 5,
+        "product_name": "DJI Osmo Action 6",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#dji-osmo-action-6",
+        "brand": "DJI",
+        "rating": "4.5",
+        "price": "436.00",
+        "currency": "USD",
+        "positive_notes": [
+            "10-bit 4K120 and 8K30 recording\r",
+            "Supports 16:9, 4:3, and 1:1 aspect ratios\r",
+            "Variable aperture F2-4 lens\r",
+            "Outstanding battery life\r",
+            "Front and rear touch displays\r",
+            "Waterproof to 65.6 feet\r",
+            "Small, mountable design"
+        ],
+        "negative_notes": [
+            "Smartphones are better in low light\r",
+            "Doesn't match GoPro's app and cloud features"
+        ],
+        "specifications": {
+            "Dimensions": "1.3 by 2.9 by 1.9 inches",
+            "Weight": "5.3 oz",
+            "Type": "Action Camera",
+            "Sensor Resolution": "38 MP",
+            "Sensor Type": "CMOS",
+            "Sensor Size": "Type 1/1.1",
+            "Memory Card Slots": "1",
+            "Memory Card Format": "microSDXC",
+            "Battery Type": "DJI Osmo 1,950mAh",
+            "Minimum ISO": "100",
+            "Maximum ISO": "51200",
+            "Stabilization": "Digital",
+            "Display Size": "2.5 inches",
+            "Touch Screen": "Yes",
+            "Connectivity": "Wi-Fi, Bluetooth, USB-C",
+            "Maximum Waterproof Depth": "65.6 feet",
+            "Video Resolution": "8K",
+            "HDMI Output": "None",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 6,
+        "product_name": "Panasonic Lumix DC-G9 II",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#panasonic-lumix-dc-g9-ii",
+        "brand": "Panasonic",
+        "rating": "4.5",
+        "price": "760.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Crisp 25MP photos with 100MP multi-sampling\r",
+            "Fast phase detect focus system\r",
+            "Effective subject recognition and tracking\r",
+            "Large, 120fps electronic viewfinder\r",
+            "16-bit Raw images handle edits well\r",
+            "Fantastic control scheme\r",
+            "Stabilized 10-bit video\r",
+            "Works with Micro Four Thirds lens library"
+        ],
+        "negative_notes": [
+            "Oversized body for Micro Four Thirds\r",
+            "Omits UVC/UAC webcam support\r",
+            "Middling battery life"
+        ],
+        "specifications": {
+            "Dimensions": "4.0 by 5.3 by 3.5 inches",
+            "Weight": "1.4 lb",
+            "Type": "Mirrorless",
+            "Sensor Resolution": "25 MP",
+            "Sensor Type": "CMOS",
+            "Sensor Size": "Micro Four Thirds",
+            "Lens Mount": "Micro Four Thirds",
+            "Memory Card Slots": "2",
+            "Memory Card Format": "SDXC (UHS-II)",
+            "Battery Type": "Panasonic DMW-BLK22",
+            "Minimum ISO": "50",
+            "Maximum ISO": "25600",
+            "Stabilization": "5-Axis IBIS",
+            "Display Size": "3.0 inches",
+            "Display Resolution": "1.8 million dots",
+            "Touch Screen": "Yes",
+            "Viewfinder Type": "EVF",
+            "Viewfinder Magnification": "0.8x",
+            "EVF Resolution": "3.7 million dots",
+            "Connectivity": "Bluetooth, Wi-Fi, HDMI, USB-C, Microphone (3.5mm), Headphone (3.5mm), Remote (2.5mm)",
+            "Video Resolution": "5.7K",
+            "HDMI Output": "4:2:2 10-bit",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 7,
+        "product_name": "Camp Snap Screen Free Digital Camera",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#camp-snap-screen-free-digital-camera",
+        "brand": null,
+        "rating": "4.0",
+        "price": "69.95",
+        "currency": "USD",
+        "positive_notes": [
+            "Simple, one-button operation\r",
+            "No rear LCD for distraction-free photography\r",
+            "Lets you make and load your own color profiles for artistic effects\r",
+            "USB-C charging and transfer\r",
+            "Pre-loaded with memory card that holds 2,000 photos\r",
+            "Waterproof case available"
+        ],
+        "negative_notes": [
+            "Snobby photogs will hate it\r",
+            "May miss candids due to shutter lag\r",
+            "LED flash doesn't freeze motion like Xenon"
+        ],
+        "specifications": {
+            "Dimensions": "2.5 by 4.5 by 1.0 inches",
+            "Type": "Compact",
+            "Sensor Resolution": "8 MP",
+            "Sensor Type": "CMOS",
+            "Sensor Size": "Type 1/3.2",
+            "Memory Card Slots": "1",
+            "Memory Card Format": "microSD",
+            "Battery Type": "Internal",
+            "35mm Equivalent (Wide)": "35 mm",
+            "Stabilization": "None",
+            "Viewfinder Type": "Optical",
+            "Connectivity": "USB-C"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 8,
+        "product_name": "Canon EOS R50 V",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#canon-eos-r50-v",
+        "brand": "Canon",
+        "rating": "4.0",
+        "price": "568.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Records 10-bit 4K30 with full sensor width\r",
+            "More than a dozen color profiles and C-Log3 support\r",
+            "Dual tripod mounts for widescreen and vertical recording\r",
+            "Clear sound from three-capsule mic system\r",
+            "24MP stills with mechanical shutter for flash sync"
+        ],
+        "negative_notes": [
+            "Cropped angle of view at 4K60\r",
+            "Image sensor isn't stabilized\r",
+            "May overheat during long-form recording"
+        ],
+        "specifications": {
+            "Dimensions": "3.4 by 4.6 by 2.7 inches",
+            "Weight": "13.1 oz",
+            "Type": "Mirrorless",
+            "Sensor Resolution": "24 MP",
+            "Sensor Type": "CMOS",
+            "Sensor Size": "APS-C",
+            "Lens Mount": "Canon RF",
+            "Memory Card Slots": "1",
+            "Memory Card Format": "SDXC (UHS-II)",
+            "Battery Type": "Canon LP-E17",
+            "Minimum ISO": "100",
+            "Maximum ISO": "51200",
+            "Stabilization": "Digital",
+            "Display Size": "3 inches",
+            "Display Resolution": "1.04 million dots",
+            "Touch Screen": "Yes",
+            "Viewfinder Type": "None",
+            "Connectivity": "Wi-Fi, micro HDMI, Microphone (3.5mm), Headphone (3.5mm), Bluetooth, Remote (2.5mm)",
+            "Video Resolution": "4K",
+            "HDMI Output": "4:2:2 10-bit",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 9,
+        "product_name": "Nikon Z50II",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#nikon-z50ii",
+        "brand": "Nikon",
+        "rating": "4.0",
+        "price": "1006.95",
+        "currency": "USD",
+        "positive_notes": [
+            "3D Tracking supports up to 30fps focus drive\r",
+            "Sizable buffer for burst photography\r",
+            "Full-width 4K30 and cropped 4K60 with 10-bit color\r",
+            "Easily accessible color profiles and filters\r",
+            "Light and compact build with weather protection\r",
+            "Flip-out LCD with touch support and eye-level viewfinder\r",
+            "Built-in flash"
+        ],
+        "negative_notes": [
+            "Mediocre battery life\r",
+            "Pre-capture mode restricted to JPGs\r",
+            "Omits focus joystick"
+        ],
+        "specifications": {
+            "Dimensions": "3.8 by 5.0 by 2.6 inches",
+            "Weight": "17.5 oz",
+            "Type": "Mirrorless",
+            "Sensor Resolution": "20.9 MP",
+            "Sensor Type": "CMOS",
+            "Sensor Size": "APS-C",
+            "Lens Mount": "Nikon Z",
+            "Memory Card Slots": "1",
+            "Memory Card Format": "SDXC (UHS-II)",
+            "Battery Type": "Nikon EN-EL25a",
+            "Minimum ISO": "100",
+            "Maximum ISO": "204800",
+            "Stabilization": "None",
+            "Display Size": "3.2 inches",
+            "Display Resolution": "1.04 million dots",
+            "Touch Screen": "Yes",
+            "Viewfinder Type": "EVF",
+            "Viewfinder Magnification": "0.68x",
+            "EVF Resolution": "2.4 million dots",
+            "Connectivity": "Wi-Fi, micro HDMI, Microphone (3.5mm), Headphone (3.5mm), Bluetooth, USB-C",
+            "Video Resolution": "4K",
+            "HDMI Output": "4:2:2 10-bit",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-digital-cameras",
+        "position": 10,
+        "product_name": "DJI Osmo Pocket 3",
+        "product_url": "https://www.pcmag.com/picks/the-best-digital-cameras#dji-osmo-pocket-3",
+        "brand": "DJI",
+        "rating": "4.0",
+        "price": "418.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Large image sensor excels in dim light\r",
+            "Excellent battery life\r",
+            "Records long clips without overheating\r",
+            "Built-in wireless mic support \r",
+            "USB-C charging"
+        ],
+        "negative_notes": [
+            "Not rugged or weatherproof\r",
+            "Costs more than the Pocket 2"
+        ],
+        "specifications": {
+            "Dimensions": "5.6 by 1.6 by 1.2 inches",
+            "Weight": "6.4 oz",
+            "Type": "Compact",
+            "Sensor Size": "Type 1",
+            "Memory Card Slots": "1",
+            "Memory Card Format": "microSDXC",
+            "Battery Type": "Internal",
+            "35mm Equivalent (Wide)": "20 mm",
+            "Stabilization": "Gimbal",
+            "Display Size": "2 inches",
+            "Touch Screen": "Yes",
+            "Connectivity": "USB-C, Wi-Fi, Bluetooth",
+            "Video Resolution": "4K",
+            "HDMI Output": "None",
+            "Flat Profile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 1,
+        "product_name": "Hisense 65U65QF",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#hisense-65u65qf",
+        "brand": "Hisense",
+        "rating": "4.5",
+        "price": "547.97",
+        "currency": "USD",
+        "positive_notes": [
+            "Affordable\r",
+            "Bright, colorful picture\r",
+            "144Hz with AMD FreeSync Premium Pro\r",
+            "Apple AirPlay"
+        ],
+        "negative_notes": [
+            "Some light bloom\r",
+            "No hands-free voice control"
+        ],
+        "specifications": {
+            "Panel Type": "LED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840  by 2,160",
+            "Video Inputs": "HDMI, Composite, RF, USB",
+            "HDR": "Dolby Vision, HDR-10",
+            "HDMI Ports": "4",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "1024 nits",
+            "Refresh Rate": "144 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "4.6 ms",
+            "Input Lag (4K60)": "13.1 ms",
+            "AMD FreeSync": "FreeSync Premium Pro",
+            "Nvidia G-Sync": "None"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 2,
+        "product_name": "LG Evo C5 65-Inch OLED TV (OLED65C5PUA)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#lg-65-inch-evo-c5-oled-tv",
+        "brand": "LG",
+        "rating": "4.5",
+        "price": "1299.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Vivid, accurate colors\r",
+            "Excellent contrast and detail\r",
+            "Sleek design\r",
+            "WebOS with Apple AirPlay, Google Cast, and hands-free Alexa"
+        ],
+        "negative_notes": [
+            "Not the brightest OLED\r",
+            "No ATSC 3.0"
+        ],
+        "specifications": {
+            "Panel Type": "OLED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840 by 2,160",
+            "Video Inputs": "HDMI, RF, USB",
+            "HDR": "Dolby Vision, HDR10",
+            "HDMI Ports": "4",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "944 nits",
+            "Refresh Rate": "120 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "4.5 ms",
+            "Input Lag (4K60)": "12.9 ms",
+            "AMD FreeSync": "FreeSync",
+            "Nvidia G-Sync": "G-Sync Compatible"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 3,
+        "product_name": "Panasonic 65-Inch Z95B OLED TV (TV-65Z95BP)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#panasonic-65-inch-z95b-oled-tv",
+        "brand": "Panasonic",
+        "rating": "4.5",
+        "price": "2569.39",
+        "currency": "USD",
+        "positive_notes": [
+            "Very bright picture\r",
+            "Wide, accurate color\r",
+            "Built-in 5.1.2-channel spatial audio system\r",
+            "Fire TV with hands-free Alexa+, Apple AirPlay\r",
+            "ATSC 3.0 tuner"
+        ],
+        "negative_notes": [
+            "Expensive\r",
+            "Chunky design"
+        ],
+        "specifications": {
+            "Panel Type": "OLED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840 by 2,160",
+            "Video Inputs": "HDMI, RF, USB",
+            "HDR": "Dolby Vision, HDR10",
+            "HDMI Ports": "4",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "1775 nits",
+            "Refresh Rate": "144 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "4.8 ms",
+            "Input Lag (4K60)": "12.6 ms",
+            "AMD FreeSync": "FreeSync Premium Pro",
+            "Nvidia G-Sync": "G-Sync Compatible"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 4,
+        "product_name": "Hisense 65U8QG",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#hisense-65u8qg",
+        "brand": "Hisense",
+        "rating": "4.0",
+        "price": "786.46",
+        "currency": "USD",
+        "positive_notes": [
+            "Incredibly bright picture\r",
+            "Deep blacks\r",
+            "Wide, accurate colors\r",
+            "4.1.2-channel spatial audio system\r",
+            "165Hz VRR with AMD FreeSync Premium Pro\r",
+            "Apple AirPlay and Google Cast\r",
+            "Side-mounted USB-C port that supports DisplayPort video"
+        ],
+        "negative_notes": [
+            "Only three HDMI ports\r",
+            "Slight light bloom\r",
+            "More expensive than its predecessor"
+        ],
+        "specifications": {
+            "Panel Type": "LED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840 by 2,160",
+            "Video Inputs": "HDMI, USB, RF",
+            "HDR": "Dolby Vision, HDR-10",
+            "HDMI Ports": "3",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "3200 nits",
+            "Refresh Rate": "165 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "4.3 ms",
+            "Input Lag (4K60)": "10.1 ms",
+            "AMD FreeSync": "FreeSync Premium Pro",
+            "Nvidia G-Sync": "None"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 5,
+        "product_name": "Roku 65-Inch Pro Series Mini-LED TV (2025)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#roku-65-inch-pro-series-mini-led-tv-2025",
+        "brand": "Roku",
+        "rating": "4.0",
+        "price": "999.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Bright, colorful picture\r",
+            "Simple, easy-to-use interface\r",
+            "Hands-free voice control\r",
+            "Remote finder"
+        ],
+        "negative_notes": [
+            "No full voice assistant\r",
+            "Lacks ATSC 3.0"
+        ],
+        "specifications": {
+            "Panel Type": "LED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840 by 2,160",
+            "Video Inputs": "HDMI, RF, USB",
+            "HDR": "Dolby Vision, HDR-10",
+            "HDMI Ports": "4",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "1941 nits",
+            "Refresh Rate": "120 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "5.2 ms",
+            "Input Lag (4K60)": "9.4 ms",
+            "AMD FreeSync": "FreeSync Premium Pro",
+            "Nvidia G-Sync": "None"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 6,
+        "product_name": "Vizio 65-Inch Mini LED Quantum 4K Smart TV (VQM65C-1004)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#vizio-65-inch-mini-led-quantum-tv-vqm65c-1004",
+        "brand": "VIZIO",
+        "rating": "4.0",
+        "price": "398.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent color performance\r",
+            "Satisfyingly bright\r",
+            "Supports Apple AirPlay and Google Cast\r",
+            "Inexpensive"
+        ],
+        "negative_notes": [
+            "Only three HDMI ports\r",
+            "Occasionally clipped highlights and muddy shadows\r",
+            "Limited voice control features"
+        ],
+        "specifications": {
+            "Panel Type": "LED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840 by 2,160",
+            "Video Inputs": "HDMI, RF, USB",
+            "HDR": "Dolby Vision, HDR10, HDR10+",
+            "HDMI Ports": "3",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "766 nits",
+            "Refresh Rate": "60 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "5.3 ms",
+            "Input Lag (4K60)": "9.5 ms",
+            "AMD FreeSync": "None",
+            "Nvidia G-Sync": "None"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 7,
+        "product_name": "65\" Amazon Fire TV Omni Mini-LED Series 4K 144Hz Smart TV",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#amazon-fire-tv-omni-mini-led-65-inch",
+        "brand": "Amazon",
+        "rating": "4.0",
+        "price": "929.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Bright picture with balanced color and strong contrast\r",
+            "Hands-free Alexa integration\r",
+            "Supports Apple AirPlay 2\r",
+            "120Hz with VRR and AMD FreeSync Premium Pro"
+        ],
+        "negative_notes": [
+            "Color gamut isn't as wide as competitors\r",
+            "Can suffer from light bloom"
+        ],
+        "specifications": {
+            "Panel Type": "LED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840 by 2,160",
+            "Video Inputs": "HDMI, RF, USB",
+            "HDR": "Dolby Vision, HDR-10",
+            "HDMI Ports": "4",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "1623 nits",
+            "Refresh Rate": "120 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "6.4 ms",
+            "AMD FreeSync": "FreeSync Premium Pro",
+            "Nvidia G-Sync": "None"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 8,
+        "product_name": "Samsung 65-Inch S95F OLED TV",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#samsung-65-inch-s95f-oled-tv",
+        "brand": "Samsung",
+        "rating": "4.0",
+        "price": "2197.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Very bright OLED panel\r",
+            "Excellent color performance\r",
+            "4.2.2-channel speaker system\r",
+            "One Connect Box aids in cable management"
+        ],
+        "negative_notes": [
+            "Expensive\r",
+            "No ATSC 3.0 or Dolby Vision\r",
+            "Only supports Wi-Fi 5"
+        ],
+        "specifications": {
+            "Panel Type": "OLED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840 by 2,160",
+            "Video Inputs": "HDMI, USB, RF",
+            "HDR": "HDR-10",
+            "HDMI Ports": "4",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "1364 nits",
+            "Contrast Ratio": "Infinite",
+            "Refresh Rate": "120 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "9.6 ms",
+            "Input Lag (4K60)": "4.8 ms",
+            "AMD FreeSync": "FreeSync Premium Pro",
+            "Nvidia G-Sync": "G-Sync Compatible"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-tvs",
+        "position": 9,
+        "product_name": "TCL 65-Inch QM9K Series QD-Mini LED TV (65QM9K)",
+        "product_url": "https://www.pcmag.com/picks/the-best-tvs#tcl-65-inch-qm9k",
+        "brand": "TCL",
+        "rating": "4.0",
+        "price": "1299.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Very bright with wide colors\r",
+            "Little light bloom\r",
+            "Supports Apple AirPlay, Google Cast, and Google TV with hands-free Gemini"
+        ],
+        "negative_notes": [
+            "High list price"
+        ],
+        "specifications": {
+            "Panel Type": "LED",
+            "Screen Size": "65 inches",
+            "Resolution": "3,840 by 2,160",
+            "Video Inputs": "HDMI, RF, USB",
+            "HDR": "Dolby Vision, HDR10",
+            "HDMI Ports": "4",
+            "Streaming Services": "Yes",
+            "Screen Brightness": "3330 nits",
+            "Refresh Rate": "144 Hz",
+            "VRR": "Yes",
+            "Input Lag (1080p120)": "4.8 ms",
+            "Input Lag (4K60)": "13.1 ms",
+            "AMD FreeSync": "FreeSync Premium Pro",
+            "Nvidia G-Sync": "None"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 1,
+        "product_name": "Apple AirPods Pro 3",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#apple-airpods-pro-3",
+        "brand": "Apple",
+        "rating": "5.0",
+        "price": "229.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Outstanding noise cancellation \r",
+            "Superb sound quality\r",
+            "Long battery life\r",
+            "Built-in heart rate monitor\r",
+            "Useful Live Translation capabilities\r",
+            "Comfortable, secure fit\r",
+            "Waterproof"
+        ],
+        "negative_notes": [
+            "No user-adjustable EQ"
+        ],
+        "specifications": {
+            "Type": "In-Canal",
+            "Wireless": "Yes",
+            "True Wireless": "Yes",
+            "Connection Type": "Bluetooth",
+            "Water/Sweat-Resistant": "Yes",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 2,
+        "product_name": "Apple AirPods Max 2",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#apple-airpods-max-2",
+        "brand": "Apple",
+        "rating": "4.5",
+        "price": "519.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Class-leading noise cancellation\r",
+            "Unbeatable transparency modes\r",
+            "Excellent audio performance\r",
+            "Deep ecosystem integration\r",
+            "Useful advanced features like Live Translation"
+        ],
+        "negative_notes": [
+            "Expensive\r",
+            "No user-adjustable EQ\r",
+            "Only average battery life"
+        ],
+        "specifications": {
+            "Type": "Circumaural (over-ear)",
+            "Wireless": "Yes",
+            "Connection Type": "Bluetooth 5.3, USB-C",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 3,
+        "product_name": "Bose QuietComfort Ultra Earbuds (2nd Gen)",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#bose-quietcomfort-ultra-earbuds-2nd-gen",
+        "brand": "Bose",
+        "rating": "4.5",
+        "price": "249",
+        "currency": "USD",
+        "positive_notes": [
+            "Incredibly effective noise cancellation\r",
+            "Outstanding audio with rich bass and bright highs\r",
+            "High-quality codec support\r",
+            "Good transparency modes\r",
+            "Wireless charging"
+        ],
+        "negative_notes": [
+            "Large buds with finicky controls\r",
+            "EQ options could be better"
+        ],
+        "specifications": {
+            "Type": "In-Canal",
+            "Wireless": "Yes",
+            "True Wireless": "Yes",
+            "Connection Type": "Bluetooth",
+            "Water/Sweat-Resistant": "Yes",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 4,
+        "product_name": "Sony WH-1000XM6",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#sony-wh-1000xm6",
+        "brand": "Sony",
+        "rating": "4.5",
+        "price": "398",
+        "currency": "USD",
+        "positive_notes": [
+            "Outstanding noise cancellation\r",
+            "Exceptional audio response\r",
+            "Advanced Bluetooth codec support\r",
+            "Comfortable fit\r",
+            "Foldable design"
+        ],
+        "negative_notes": [
+            "Expensive\r",
+            "Average battery life"
+        ],
+        "specifications": {
+            "Type": "Circumaural (over-ear)",
+            "Wireless": "Yes",
+            "Connection Type": "Bluetooth, Stereo 3.5mm",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 5,
+        "product_name": "Earfun Air Pro 4+",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#earfun-air-pro-4-plus",
+        "brand": null,
+        "rating": "4.5",
+        "price": "79.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Friendly price\r",
+            "Excellent sound with powerful bass\r",
+            "Strong ANC\r",
+            "Broad codec supports\r",
+            "Feature-rich"
+        ],
+        "negative_notes": [
+            "Touch controls can be finicky\r",
+            "Some minor app and LE audio issues"
+        ],
+        "specifications": {
+            "Type": "In-Ear",
+            "Wireless": "Yes",
+            "True Wireless": "Yes",
+            "Connection Type": "Bluetooth",
+            "Water/Sweat-Resistant": "Yes",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 6,
+        "product_name": "iClever BTH20",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#iclever-bth20",
+        "brand": "iClever",
+        "rating": "4.5",
+        "price": "31.49",
+        "currency": "USD",
+        "positive_notes": [
+            "Comfortable, flexible fit\r",
+            "Long battery life\r",
+            "Active noise cancellation\r",
+            "AAC codec support"
+        ],
+        "negative_notes": [
+            "Pricier than the competition\r",
+            "Mids can be hollow"
+        ],
+        "specifications": {
+            "Type": "Circumaural (over-ear)",
+            "Wireless": "Yes",
+            "Connection Type": "Bluetooth, USB-C, Stereo 3.5mm",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 7,
+        "product_name": "Apple AirPods 4 with Active Noise Cancellation",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#apple-airpods-4-with-active-noise-cancellation",
+        "brand": "Apple",
+        "rating": "4.0",
+        "price": "148.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Full-bodied bass and clear highs\r",
+            "Impressive active noise cancellation\r",
+            "Hands-free Siri with gesture-based interactions \r",
+            "H2 chip enables multiple adaptive audio features"
+        ],
+        "negative_notes": [
+            "Open design can cause inconsistent ear-to-ear fit\r",
+            "So-so battery life\r",
+            "No user-adjustable EQ"
+        ],
+        "specifications": {
+            "Type": "Open-style earbuds",
+            "Wireless": "Yes",
+            "True Wireless": "Yes",
+            "Connection Type": "Bluetooth",
+            "Water/Sweat-Resistant": "Yes",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 8,
+        "product_name": "Google Pixel Buds 2a ANC Wireless Earbuds (Hazel)",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#google-pixel-buds-2a",
+        "brand": "Google",
+        "rating": "4.0",
+        "price": "109.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Good noise cancellation for the price\r",
+            "Clear, natural audio\r",
+            "Comfortable fit\r",
+            "Voice access to Gemini\r",
+            "Long battery life\r",
+            "Affordable"
+        ],
+        "negative_notes": [
+            "No wireless charging"
+        ],
+        "specifications": {
+            "Type": "In-Canal",
+            "Wireless": "Yes",
+            "True Wireless": "Yes",
+            "Connection Type": "Bluetooth",
+            "Water/Sweat-Resistant": "Yes",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 9,
+        "product_name": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#bose-quietcomfort-ultra-headphones-2nd-gen",
+        "brand": "Bose",
+        "rating": "4.0",
+        "price": "449.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Crisp, detailed sound with deep bass\r",
+            "Excellent noise cancellation\r",
+            "Lossless audio via USB-C\r",
+            "Good battery life\r",
+            "Comfortable to wear\r",
+            "Quick to power on and connect"
+        ],
+        "negative_notes": [
+            "High price\r",
+            "Basic app with limited EQ"
+        ],
+        "specifications": {
+            "Type": "Circumaural (over-ear)",
+            "Wireless": "Yes",
+            "Connection Type": "Bluetooth, Stereo 3.5mm, USB-C",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 10,
+        "product_name": "Sony WF-1000XM6",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#sony-wf-1000xm6",
+        "brand": "Sony",
+        "rating": "4.0",
+        "price": "328.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent audio response\r",
+            "Top codec support\r",
+            "Adjustable EQ\r",
+            "Solid battery life"
+        ],
+        "negative_notes": [
+            "Finding a tight fit is tricky\r",
+            "Apple and Bose are better at noise cancellation\r",
+            "Expensive"
+        ],
+        "specifications": {
+            "Type": "In-Ear",
+            "Wireless": "Yes",
+            "True Wireless": "Yes",
+            "Connection Type": "Bluetooth",
+            "Water/Sweat-Resistant": "Yes",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-headphones",
+        "position": 11,
+        "product_name": "Beats Powerbeats Pro 2",
+        "product_url": "https://www.pcmag.com/picks/the-best-headphones#beats-powerbeats-pro-2",
+        "brand": "Beats",
+        "rating": "4.0",
+        "price": "249.00",
+        "currency": "USD",
+        "positive_notes": [
+            "Bass-forward audio\r",
+            "Secure and comfortable fit\r",
+            "Seamless iOS integration\r",
+            "Accurate heart rate monitoring\r",
+            "Solid battery life"
+        ],
+        "negative_notes": [
+            "Pricey"
+        ],
+        "specifications": {
+            "Type": "In-Canal",
+            "Wireless": "Yes",
+            "True Wireless": "Yes",
+            "Connection Type": "Bluetooth",
+            "Water/Sweat-Resistant": "Yes",
+            "Active Noise Cancellation": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020",
+        "position": 1,
+        "product_name": null,
+        "product_url": null,
+        "brand": null,
+        "rating": null,
+        "price": null,
+        "currency": null,
+        "positive_notes": [],
+        "negative_notes": [],
+        "specifications": {}
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020",
+        "position": 2,
+        "product_name": null,
+        "product_url": null,
+        "brand": null,
+        "rating": null,
+        "price": null,
+        "currency": null,
+        "positive_notes": [],
+        "negative_notes": [],
+        "specifications": {}
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020",
+        "position": 3,
+        "product_name": null,
+        "product_url": null,
+        "brand": null,
+        "rating": null,
+        "price": null,
+        "currency": null,
+        "positive_notes": [],
+        "negative_notes": [],
+        "specifications": {}
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020",
+        "position": 4,
+        "product_name": null,
+        "product_url": null,
+        "brand": null,
+        "rating": null,
+        "price": null,
+        "currency": null,
+        "positive_notes": [],
+        "negative_notes": [],
+        "specifications": {}
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020",
+        "position": 5,
+        "product_name": null,
+        "product_url": null,
+        "brand": null,
+        "rating": null,
+        "price": null,
+        "currency": null,
+        "positive_notes": [],
+        "negative_notes": [],
+        "specifications": {}
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 1,
+        "product_name": "Netflix",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#netflix",
+        "brand": "Netflix",
+        "rating": "4.5",
+        "price": "8.99",
+        "currency": "USD",
+        "positive_notes": [
+            "High-quality original programming\r",
+            "A greater live sports push\r",
+            "Excellent apps and features\r",
+            "Offline downloads on mobile\r",
+            "Cool mobile games"
+        ],
+        "negative_notes": [
+            "The ad-based tier doesn't include the full library\r",
+            "Growing increasingly expensive"
+        ],
+        "specifications": {
+            "Starting Price": "$8.99 per month",
+            "Concurrent Streams": "2 or 4",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Anime": "Yes",
+            "Ads": "Yes",
+            "Offline Downloads on Mobile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 2,
+        "product_name": "Hulu",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#hulu",
+        "brand": "Hulu",
+        "rating": "4.0",
+        "price": null,
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent TV series selection\r",
+            "Extensive live TV channel lineup\r",
+            "Robust unlimited cloud DVR option\r",
+            "Available on nearly every media streaming device\r",
+            "Appealing bundle deals"
+        ],
+        "negative_notes": [
+            "Base plan includes ads\r",
+            "Offline downloads require a premium account\r",
+            "Missing all Bally Sports and most SportsNet RSNs"
+        ],
+        "specifications": {
+            "Starting Price": "$11.99 per month; $88.99 per month",
+            "Concurrent Streams": "2 or Unlimited (at home) and 3 (mobile devices)",
+            "Live TV": "Yes",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Anime": "Yes",
+            "Ads": "Yes",
+            "Offline Downloads on Mobile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 3,
+        "product_name": "Peacock",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#peacock",
+        "brand": "NBC Universal",
+        "rating": "4.0",
+        "price": "12",
+        "currency": "USD",
+        "positive_notes": [
+            "Many popular movies and network shows\r",
+            "Live sports\r",
+            "Flexible plan pricing\r",
+            "Supports multiple account profiles"
+        ],
+        "negative_notes": [
+            "Constantly changing movie library\r",
+            "New users can't create a free account"
+        ],
+        "specifications": {
+            "Starting Price": "$7.99 per month",
+            "Concurrent Streams": "3",
+            "Live TV": "Yes",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Ads": "Yes",
+            "Offline Downloads on Mobile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 4,
+        "product_name": "Tubi",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#tubi",
+        "brand": null,
+        "rating": "4.0",
+        "price": "0",
+        "currency": "USD",
+        "positive_notes": [
+            "Free\r",
+            "Extensive library of movies and shows\r",
+            "Live TV\r",
+            "Modern apps and interfaces\r",
+            "Supports watchlists \r",
+            "Parental control features"
+        ],
+        "negative_notes": [
+            "720p streaming resolution cap\r",
+            "Lacks an ad-free option"
+        ],
+        "specifications": {
+            "Starting Price": "Free",
+            "Concurrent Streams": "Unlimited",
+            "Live TV": "Yes",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Anime": "Yes",
+            "Ads": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 5,
+        "product_name": "YouTube TV",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#youtube-tv",
+        "brand": "Google",
+        "rating": "4.0",
+        "price": "75",
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent lineup of sports, news, and entertainment channels\r",
+            "Impressive viewing features for sports fans\r",
+            "Robust and easy-to-use DVR features\r",
+            "Intuitive interface\r",
+            "Supports three simultaneous streams per account by default\r",
+            "Excellent add-ons"
+        ],
+        "negative_notes": [
+            "Expensive\r",
+            "Lacks most SportsNet and all Bally Sports RSNs"
+        ],
+        "specifications": {
+            "Starting Price": "$82.99 per month",
+            "Concurrent Streams": "3 or Unlimited (at home)",
+            "Live TV": "Yes",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Ads": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 6,
+        "product_name": "Amazon Prime Video",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#amazon-prime-video",
+        "brand": "Amazon",
+        "rating": "4.0",
+        "price": null,
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent original content\r",
+            "4K and HDR streaming\r",
+            "Select live sports\r",
+            "Supports offline downloads, multiple viewer profiles, and audio descriptions\r",
+            "Lets you rent or buy movies and TV shows\r",
+            "Streams select movies currently in theaters"
+        ],
+        "negative_notes": [
+            "Not as many high-quality original TV shows as competitors\r",
+            "4K content is locked to the Video Ultra tier"
+        ],
+        "specifications": {
+            "Starting Price": "$8.99 per month",
+            "Concurrent Streams": "5",
+            "Live TV": "Yes",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Anime": "Yes",
+            "Ads": "Yes",
+            "Offline Downloads on Mobile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 7,
+        "product_name": "Disney+",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#disney-plus",
+        "brand": "Disney",
+        "rating": "4.0",
+        "price": "0",
+        "currency": "USD",
+        "positive_notes": [
+            "Central hub for Disney-owned content\r",
+            "Lets you watch Hulu programming within the app\r",
+            "4K streaming\r",
+            "Good performance in testing"
+        ],
+        "negative_notes": [
+            "Mostly relies on existing franchises\r",
+            "Hulu and ESPN content costs extra\r",
+            "Offline downloads locked to Premium tier"
+        ],
+        "specifications": {
+            "Starting Price": "$11.99 per month",
+            "Concurrent Streams": "4",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Ads": "Yes",
+            "Offline Downloads on Mobile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 8,
+        "product_name": "HBO Max",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#hbo-max",
+        "brand": "HBO",
+        "rating": "4.0",
+        "price": null,
+        "currency": "USD",
+        "positive_notes": [
+            "Huge catalog of popular shows and movies from many sources\r",
+            "Attractive apps\r",
+            "User profiles and parental control tools\r",
+            "Ad-free tier lets you download content for offline viewing\r",
+            "Live sports\r",
+            "Ultimate tier includes far more 4K content than the other plans"
+        ],
+        "negative_notes": [
+            "Relatively expensive\r",
+            "Ad-supported tier doesn't support offline downloads\r",
+            "Potentially dramatic library changes"
+        ],
+        "specifications": {
+            "Starting Price": "$10.99 per month",
+            "Concurrent Streams": "4",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Anime": "Yes",
+            "Ads": "Yes",
+            "Offline Downloads on Mobile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 9,
+        "product_name": "Crunchyroll",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#crunchyroll",
+        "brand": "Crunchyroll",
+        "rating": "4.0",
+        "price": "7.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Expansive anime library\r",
+            "All tiers support 1080p streaming\r",
+            "Many simulcast shows\r",
+            "Some original series\r",
+            "Manga and apparel store\r",
+            "Offline downloads"
+        ],
+        "negative_notes": [
+            "Some interface clutter\r",
+            "No free tier\r",
+            "Few subtitle options"
+        ],
+        "specifications": {
+            "Starting Price": "$9.99 per month",
+            "Concurrent Streams": "6",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Anime": "Yes",
+            "Ads": "Yes",
+            "Offline Downloads on Mobile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-video-streaming-services",
+        "position": 10,
+        "product_name": "Curiosity Stream",
+        "product_url": "https://www.pcmag.com/picks/the-best-video-streaming-services#curiositystream",
+        "brand": null,
+        "rating": "4.0",
+        "price": "4.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Thousands of titles\r",
+            "Impressive originals\r",
+            "Apps for most major streaming platforms\r",
+            "Entries are either in HD or 4K quality\r",
+            "Available worldwide\r",
+            "Affordable"
+        ],
+        "negative_notes": [
+            "Limited language options beyond English\r",
+            "Somewhat narrow focus"
+        ],
+        "specifications": {
+            "Starting Price": "$5.99 per month",
+            "Concurrent Streams": "Unlimited",
+            "On-Demand Movies and TV Shows": "Yes",
+            "Original Programming": "Yes",
+            "Offline Downloads on Mobile": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 1,
+        "product_name": "Proton VPN (Windows)",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#proton-vpn",
+        "brand": null,
+        "rating": "5.0",
+        "price": "75",
+        "currency": "USD",
+        "positive_notes": [
+            "Best free plan we've seen\r",
+            "Industry-leading privacy standards\r",
+            "Global server network\r",
+            "Slick, accessible client\r",
+            "Numerous additional privacy tools\r",
+            "Ample customer support options"
+        ],
+        "negative_notes": [
+            "High latency scores in testing"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "10",
+            "500+ Servers": "Yes",
+            "Server Locations": "129 countries",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version": "Yes",
+            "Free Version Data Limit": "Unlimited"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 2,
+        "product_name": "NordVPN",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#nordvpn",
+        "brand": "NordVPN",
+        "rating": "4.5",
+        "price": null,
+        "currency": "USD",
+        "positive_notes": [
+            "Support for multi-hop, split tunneling, and Tor connections\r",
+            "Excellent speed results\r",
+            "Global server coverage\r",
+            "Wealth of available features and add-ons\r",
+            "Built-in antivirus tools"
+        ],
+        "negative_notes": [
+            "Expensive, and annual pricing could be clearer\r",
+            "Antivirus component could be better"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "6",
+            "500+ Servers": "Yes",
+            "Server Locations": "118 countries",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version Data Limit": "No Free Version"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 3,
+        "product_name": "ExpressVPN",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#expressvpn",
+        "brand": "ExpressVPN",
+        "rating": "4.0",
+        "price": "3.49",
+        "currency": "USD",
+        "positive_notes": [
+            "Large, diverse, widely distributed fleet of servers\r",
+            "Fast speed test results\r",
+            "Strong privacy and security practices\r",
+            "Support for post-quantum encryption protocols"
+        ],
+        "negative_notes": [
+            "Expensive monthly and annual plans\r",
+            "No multi-hop connections"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "10-14",
+            "500+ Servers": "Yes",
+            "Server Locations": "105 Countries",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version Data Limit": "No Free Version"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 4,
+        "product_name": "TunnelBear VPN",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#tunnelbear-vpn",
+        "brand": "TunnelBear",
+        "rating": "4.0",
+        "price": null,
+        "currency": "USD",
+        "positive_notes": [
+            "Unlimited simultaneous connections\r",
+            "Excellent privacy policy\r",
+            "Annual independent audits\r",
+            "Friendly, approachable design"
+        ],
+        "negative_notes": [
+            "No multi-hop connections\r",
+            "Unimpressive customer support"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "Unlimited",
+            "500+ Servers": "Yes",
+            "Server Locations": "45 Countries",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version": "Yes",
+            "Free Version Data Limit": "2GB per month"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 5,
+        "product_name": "CyberGhost VPN",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#cyberghost-vpn",
+        "brand": "CyberGhost",
+        "rating": "4.0",
+        "price": "2.19",
+        "currency": "USD",
+        "positive_notes": [
+            "Extensive server network\r",
+            "Task-specific servers \r",
+            "Quarterly transparency reports\r",
+            "Impressive in-app privacy tools\r",
+            "Affordable long-term subscriptions"
+        ],
+        "negative_notes": [
+            "No multi-hop connections\r",
+            "Limited add-ons\r",
+            "High monthly price"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "7",
+            "500+ Servers": "Yes",
+            "Server Locations": "90 Countries",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version Data Limit": "No Free Version"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 6,
+        "product_name": "Surfshark VPN",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#surfshark-vpn",
+        "brand": null,
+        "rating": "4.5",
+        "price": null,
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent server coverage and performance\r",
+            "Well-defined privacy policy\r",
+            "Regularly published transparency reports\r",
+            "Innovative Dausos security protocol\r",
+            "Affordable long-term plans"
+        ],
+        "negative_notes": [
+            "High monthly cost (unless you opt for an annual plan)"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "Unlimited",
+            "500+ Servers": "Yes",
+            "Server Locations": "100 Countries",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version Data Limit": "No Free Version"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 7,
+        "product_name": "IPVanish VPN",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#ipvanish-vpn",
+        "brand": "Vipre",
+        "rating": "3.5",
+        "price": "2.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Unlimited simultaneous connections\r",
+            "Good speed results in testing\r",
+            "Customizable multi-hop servers\r",
+            "Transparent privacy policy\r",
+            "Knowledgeable support team"
+        ],
+        "negative_notes": [
+            "Expensive\r",
+            "Confusing annual renewal rates\r",
+            "Mixed results unblocking Netflix"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "Unlimited",
+            "500+ Servers": "Yes",
+            "Server Locations": "150 Locations",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version Data Limit": "No Free Version"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 8,
+        "product_name": "Mullvad VPN",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#mullvad-vpn",
+        "brand": null,
+        "rating": "4.5",
+        "price": null,
+        "currency": null,
+        "positive_notes": [
+            "Affordable\r",
+            "Requires no email or account information\r",
+            "Radically transparency\r",
+            "Stalwart privacy standards\r",
+            "Anonymous account system"
+        ],
+        "negative_notes": [
+            "Awkward desktop interface\r",
+            "Modest server network\r",
+            "Inconsistent Netflix unblocking"
+        ],
+        "specifications": {
+            "Simultaneous VPN Connections": "5",
+            "500+ Servers": "Yes",
+            "Server Locations": "50 Countries",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version Data Limit": "No Free Version"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 9,
+        "product_name": "Windscribe",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#windscribe-vpn",
+        "brand": null,
+        "rating": "4.5",
+        "price": null,
+        "currency": null,
+        "positive_notes": [
+            "Industry-leading company transparency and communication\r",
+            "Large number of payment options\r",
+            "Best free plan of any VPN we've tested\r",
+            "Anonymous signup allowed\r",
+            "Unlimited number of simultaneous connections and devices\r",
+            "Helpful AI support bot"
+        ],
+        "negative_notes": [
+            "Short refund window"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "Unlimited",
+            "500+ Servers": "Yes",
+            "Server Locations": "69 Countries",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version": "Yes",
+            "Free Version Data Limit": "10GB Per Month"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-vpn-services",
+        "position": 10,
+        "product_name": "Hide.me VPN",
+        "product_url": "https://www.pcmag.com/picks/the-best-vpn-services#hideme-vpn",
+        "brand": "Hide.me",
+        "rating": "4.0",
+        "price": null,
+        "currency": null,
+        "positive_notes": [
+            "Ten simultaneous connections\r",
+            "Reliable Netflix access\r",
+            "Privacy-first policies\r",
+            "Affordable\r",
+            "Full-featured free plan"
+        ],
+        "negative_notes": [
+            "Average server numbers"
+        ],
+        "specifications": {
+            "Blocks Ads": "Yes",
+            "Simultaneous VPN Connections": "10",
+            "500+ Servers": "Yes",
+            "Server Locations": "89",
+            "Geographically Diverse Servers": "Yes",
+            "Free Version": "Yes",
+            "Free Version Data Limit": "10GB Per Month"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 1,
+        "product_name": "Bitdefender Antivirus Plus",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#bitdefender-antivirus-plus",
+        "brand": "Bitdefender",
+        "rating": "4.5",
+        "price": "50",
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent scores in independent lab tests \r",
+            "Perfect defense against phishing fraud\r",
+            "Multi-layered ransomware protection\r",
+            "Isolated browser for banking safety\r",
+            "Prevents advertisers from tracking you\r",
+            "Many security-centered bonus features\r",
+            "Protection for Windows, macOS, Android, and iOS"
+        ],
+        "negative_notes": [
+            "Mediocre score in hands-on malware blocking test\r",
+            "Full VPN access requires a separate subscription"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Website Rating": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes",
+            "Vulnerability Scan": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 2,
+        "product_name": "Norton AntiVirus Plus",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#norton-antivirus-plus",
+        "brand": "Norton",
+        "rating": "4.5",
+        "price": "29.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Perfect scores in independent lab tests \r",
+            "Excellent scores in hands-on tests\r",
+            "Ransomware Protection foils ransomware attacks\r",
+            "New protection for AI agents\r",
+            "Intelligent firewall\r",
+            "Includes vulnerability scan and other suite-level features"
+        ],
+        "negative_notes": [
+            "Relatively expensive\r",
+            "Poor score in one hands-on test"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Website Rating": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes",
+            "Vulnerability Scan": "Yes",
+            "Firewall": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 3,
+        "product_name": "McAfee AntiVirus",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#mcafee-antivirus",
+        "brand": "McAfee",
+        "rating": "4.0",
+        "price": "49.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Near-perfect lab test scores\r",
+            "Excellent scores in our hands-on tests\r",
+            "Money-back virus protection pledge"
+        ],
+        "negative_notes": [
+            "Missed two ransomware samples in testing\r",
+            "Protects just one PC with no volume discount"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Website Rating": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes",
+            "Firewall": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 4,
+        "product_name": "ESET NOD32 Antivirus",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#eset-nod32-antivirus",
+        "brand": "ESET",
+        "rating": "4.0",
+        "price": null,
+        "currency": "USD",
+        "positive_notes": [
+            "Perfect scores from four independent labs \r",
+            "HIPS component blocks exploits\r",
+            "Comprehensive device control"
+        ],
+        "negative_notes": [
+            "Poor score in our malware-blocking test\r",
+            "Ransomware protection not effective in testing"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 5,
+        "product_name": "Emsisoft Anti-Malware",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#emsisoft-anti-malware",
+        "brand": "Emsi Software",
+        "rating": "4.0",
+        "price": "29.95",
+        "currency": "USD",
+        "positive_notes": [
+            "Online console allows full remote management\r",
+            "Prevented all file-encrypting ransomware behavior in testing\r",
+            "Very good scores in our hands-on tests\r",
+            "Dangerous website blocking is browser-independent"
+        ],
+        "negative_notes": [
+            "Unusually lengthy initial scan\r",
+            "Scores from just one independent lab"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 6,
+        "product_name": "G Data Antivirus",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#g-data-antivirus",
+        "brand": "G Data Software AG",
+        "rating": "4.0",
+        "price": "29.95",
+        "currency": "USD",
+        "positive_notes": [
+            "Good score on our hands-on malware protection test\r",
+            "Protects against banking Trojans, keyloggers, ransomware, and exploits\r",
+            "Relatively inexpensive\r",
+            "Includes spam filter"
+        ],
+        "negative_notes": [
+            "Only one recent lab score available"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 7,
+        "product_name": "Malwarebytes Premium Security",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#malwarebytes-premium-security",
+        "brand": "Malwarebytes",
+        "rating": "4.0",
+        "price": "44.99",
+        "currency": "USD",
+        "positive_notes": [
+            "Near-perfect score in malware blocking test \r",
+            "Very good protection against malicious and fraudulent sites\r",
+            "Ransomware protection detected all samples\r",
+            "Now includes tools and data breach reporting\r",
+            "Perfect score from one antivirus testing lab"
+        ],
+        "negative_notes": [
+            "Some tools limited to Windows 11"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 8,
+        "product_name": "Sophos Home Premium",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#sophos-home-premium",
+        "brand": "Sophos",
+        "rating": "4.0",
+        "price": "39.98",
+        "currency": "USD",
+        "positive_notes": [
+            "Excellent scores in our hands-on tests\r",
+            "Effective ransomware protection\r",
+            "Remotely manages up to 10 PCs or Macs\r",
+            "Inexpensive"
+        ],
+        "negative_notes": [
+            "Limited results from testing labs\r",
+            "Ineffective parental control\r",
+            "Advanced features require uncommon tech expertise"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes"
+        }
+    },
+    {
+        "category_name": "",
+        "category_url": "https://www.pcmag.com/picks/the-best-antivirus-protection",
+        "position": 9,
+        "product_name": "Webroot Essentials",
+        "product_url": "https://www.pcmag.com/picks/the-best-antivirus-protection#webroot-essentials",
+        "brand": "Webroot",
+        "rating": "4.0",
+        "price": "1",
+        "currency": "USD",
+        "positive_notes": [
+            "Small footprint on disk\r",
+            "Aced our hands-on tests\r",
+            "Can remediate ransomware damage\r",
+            "Includes LastPass password manager\r",
+            "Advanced features"
+        ],
+        "negative_notes": [
+            "Limited lab test results\r",
+            "Advanced features require uncommon expertise"
+        ],
+        "specifications": {
+            "On-Demand Malware Scan": "Yes",
+            "On-Access Malware Scan": "Yes",
+            "Website Rating": "Yes",
+            "Malicious URL Blocking": "Yes",
+            "Phishing Protection": "Yes",
+            "Behavior-Based Detection": "Yes",
+            "Firewall": "Yes"
+        }
+    }
+]

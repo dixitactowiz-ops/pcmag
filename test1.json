@@ -1,0 +1,2313 @@
+[
+    {
+        "name": "HP OmniBook 5 14 (Snapdragon)",
+        "image": "https://i.pcmag.com/imagery/reviews/01wSste7SZCOmXYYoZe2lpi-7-hero-image-gallery..v1767637128.jpg",
+        "pros": [
+            "Field-leading battery life\r",
+            "Aggressively priced, and speedy enough for the cost\r",
+            "Vivid OLED display\r",
+            "Ultra-thin, light design"
+        ],
+        "cons": [
+            "Plastic keyboard deck could use stiffening\r",
+            "Ho-hum graphics performance"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Dell XPS 14 (2026)",
+        "image": "https://i.pcmag.com/imagery/reviews/02MbyGL26srhrX1g3Gkveq0-7-hero-image-gallery..v1771517952.jpg",
+        "pros": [
+            "Vivid OLED screen\r",
+            "Potent flagship Intel chip\r",
+            "Class-leading battery life\r",
+            "Premium metal build\r",
+            "Standout 4K webcam and high-fidelity speakers\r",
+            "Warranty includes a year of onsite coverage"
+        ],
+        "cons": [
+            "Pricey configurations\r",
+            "All ports are Thunderbolt/USB Type-C"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Apple MacBook Air 13-Inch (2026, M5) [Review]",
+        "image": "https://i.pcmag.com/imagery/reviews/07myEJY7HGPrmd3aUPKj07m-6-hero-image-gallery..v1773170430.jpg",
+        "pros": [
+            "M5 CPU whizzes through productivity and graphics tasks\r",
+            "Still a standout thin, all-metal design\r",
+            "Boosted SSD speed and capacity justifies bump up in starting price\r",
+            "Quiet, fanless performance"
+        ],
+        "cons": [
+            "Battery life down a bit versus M4 model, but still competitive\r",
+            "No external design changes\r",
+            "Display still lacks OLED option"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Apple MacBook Neo",
+        "image": "https://i.pcmag.com/imagery/reviews/07bNlJlcnM2t3F89rg6YYCm-11-hero-image-gallery..v1772987422.jpg",
+        "pros": [
+            "Excellent speeds for basic computing\r",
+            "Impressive graphics performance\r",
+            "Sharper, more colorful display than almost any budget laptop\r",
+            "Premium, rigid aluminum build\r",
+            "Surprisingly low price for the package"
+        ],
+        "cons": [
+            "Limited selection of physical ports\r",
+            "One USB port is USB 2.0\r",
+            "No keyboard backlighting"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "MSI Prestige 14 Flip AI+",
+        "image": "https://i.pcmag.com/imagery/reviews/042bYTsnnIbdGkHj1zfBgKb-7-hero-image-gallery..v1774379050.jpg",
+        "pros": [
+            "Record-setting battery life in rundown testing\r",
+            "Speedy overall performance for a compact 2-in-1\r",
+            "Generous mix of ports for its size\r",
+            "Nano Pen stylus with in-chassis storage"
+        ],
+        "cons": [
+            "Dim display (even for an OLED)\r",
+            "Can run hot under heavy processor load\r",
+            "So-so webcam quality"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Lenovo ThinkPad X1 Carbon Gen 13 Aura Edition",
+        "image": "https://i.pcmag.com/imagery/reviews/04CufB3emFskUertKlTPmdI-1..v1735594586.jpg",
+        "pros": [
+            "A nearly perfect portable PC\r",
+            "Remarkably light\r",
+            "Gorgeous 2.8K OLED display\r",
+            "Fine keyboard\r",
+            "Generous array of ports for its size and profile"
+        ],
+        "cons": [
+            "No SD or microSD card slot\r",
+            "WWAN option not available yet"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Acer Chromebook Plus Spin 714",
+        "image": "https://i.pcmag.com/imagery/reviews/05MbsZRer73n116TU460tny-1..v1718139149.jpg",
+        "pros": [
+            "New AI features supercharge ChromeOS\r",
+            "12 months free Google One with Gemini Advanced \r",
+            "Versatile, durable 2-in-1 design\r",
+            "Intel Core Ultra processing and on-device AI\r",
+            "Excellent battery life \r",
+            "Clear, colorful touch screen"
+        ],
+        "cons": [
+            "Pen not included\r",
+            "ChromeOS still has quirks"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "MSI Raider 18 HX AI",
+        "image": "https://i.pcmag.com/imagery/reviews/06eIlmofXnTWXTvt1kJFKO0-4-hero-image-gallery..v1752694875.jpg",
+        "pros": [
+            "Exceptional performance\r",
+            "Dazzling mini-LED screen\r",
+            "Potent audio\r",
+            "Decent battery life"
+        ],
+        "cons": [
+            "Mostly plastic chassis\r",
+            "Loud fans\r",
+            "So-so keyboard"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "MSI Katana 15 HX",
+        "image": "https://i.pcmag.com/imagery/reviews/06nA4dHo1x3274NaHv6PuZt-8-hero-image-gallery..v1758052662.jpg",
+        "pros": [
+            "Capable everyday productivity performance\r",
+            "RTX 5050 stands up to demanding games with DLSS 4\r",
+            "Comfortable keyboard with RGB lighting\r",
+            "Varied connectivity"
+        ],
+        "cons": [
+            "Just 512GB storage is tight for modern gaming\r",
+            "Dim display\r",
+            "Chunky for a 15-inch laptop"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Framework Laptop 16 (2025)",
+        "image": "https://i.pcmag.com/imagery/reviews/05b3OfPth4pdhrqzOajnPbi-10-hero-image-gallery..v1762919075.jpg",
+        "pros": [
+            "Powerful, removable RTX 5070 GPU\r",
+            "Modular, customizable design\r",
+            "Helpful DIY and upgrade guides\r",
+            "Unparalleled connectivity"
+        ],
+        "cons": [
+            "Middling battery life\r",
+            "DIY edition and upgrades could overwhelm the average user"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Lenovo Yoga 9i Gen 10",
+        "image": "https://i.pcmag.com/imagery/reviews/079n55fRzFB1BzHcha1olAH-9-hero-image-gallery..v1757360605.jpg",
+        "pros": [
+            "On-point productivity performance\r",
+            "Gorgeous, sturdy 2-in-1 build\r",
+            "Spectacular OLED display\r",
+            "Excellent battery life"
+        ],
+        "cons": [
+            "Click-button touchpad\r",
+            "A little expensive for the component mix"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Asus ProArt PZ13 (HT5306)",
+        "image": "https://i.pcmag.com/imagery/reviews/05eLikVzijYk0jyy3ONofMl-1..v1735062682.jpg",
+        "pros": [
+            "Gorgeous OLED touch screen\r",
+            "Kickstand cover and above-average keyboard included\r",
+            "Dual high-quality cameras\r",
+            "SD card slot\r",
+            "Affordable price"
+        ],
+        "cons": [
+            "Pen not included\r",
+            "Scanty port selection and no headphone jack\r",
+            "Arm software compatibility concerns\r",
+            "No WWAN option"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Apple MacBook Pro 14-inch (2025, M5) Z1KK3LL/A",
+        "image": "https://i.pcmag.com/imagery/reviews/06VwWWP1ukSWKSgnAATzoRM-11-hero-image-gallery..v1760989348.jpg",
+        "pros": [
+            "M5 is a monster CPU and GPU upgrade\r",
+            "AI boosted with GPU Neural Accelerators\r",
+            "Same price as 2024 model"
+        ],
+        "cons": [
+            "No changes to outer design\r",
+            "Connectivity stuck at Wi-Fi 6E, Thunderbolt 4"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Dell Pro Max 18 Plus",
+        "image": "https://i.pcmag.com/imagery/reviews/05knI3bpZiytc99IEODjpX7-10-hero-image-gallery..v1763486338.jpg",
+        "pros": [
+            "Ultra performance\r",
+            "Top-end build quality\r",
+            "Vivid display\r",
+            "Supports 256GB RAM, four storage drives\r",
+            "Excellent connectivity and security"
+        ],
+        "cons": [
+            "Pricey\r",
+            "No 4K or OLED screen options\r",
+            "Short battery life"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-laptops"
+    },
+    {
+        "name": "Apple iPad (2025)",
+        "image": "https://i.pcmag.com/imagery/reviews/03bArszAhpTHCr2gtSUJx9J-1..v1743178180.jpg",
+        "pros": [
+            "Most affordable iPad\r",
+            "Good everyday performance\r",
+            "High-quality hardware\r",
+            "Improved storage options"
+        ],
+        "cons": [
+            "No Apple Intelligence\r",
+            "Hardly anything new"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Amazon Fire HD 10 (2023)",
+        "image": "https://i.pcmag.com/imagery/reviews/05H38b0i4Dv29ZacU6letRl-18..v1699643115.jpg",
+        "pros": [
+            "Affordable\r",
+            "Good build quality\r",
+            "Decent display\r",
+            "Alexa Echo Show mode"
+        ],
+        "cons": [
+            "Limited app selection \r",
+            "Amazon-focused content"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Lenovo Idea Tab Pro",
+        "image": "https://i.pcmag.com/imagery/reviews/00rIBZVSzdIqlTPj7U0344P-1..v1749085957.jpg",
+        "pros": [
+            "Large, sharp screen\r",
+            "Useful multitasking modes\r",
+            "Stylus and fast charger included\r",
+            "Supports microSD cards"
+        ],
+        "cons": [
+            "Display could be brighter\r",
+            "No IP rating"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Apple iPad Air (M4, 2026)",
+        "image": "https://i.pcmag.com/imagery/roundup-products/01LIrUDcuoBX08JLdnlJooW..v1774972036.jpg",
+        "pros": [
+            "Swift performance\r",
+            "Vibrant screen\r",
+            "Excellent radios\r",
+            "Good cameras"
+        ],
+        "cons": [
+            "No Face ID\r",
+            "Not waterproof"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Apple iPad Pro (M5)",
+        "image": "https://i.pcmag.com/imagery/reviews/05qScgOPikI1d9fzmOOJ0dX-8..v1760969438.jpg",
+        "pros": [
+            "Lightning-fast performance\r",
+            "A graphics powerhouse\r",
+            "Excellent screen\r",
+            "Quick 5G and Wi-Fi speeds\r",
+            "Capable cameras"
+        ],
+        "cons": [
+            "Battery life could be longer\r",
+            "No IP rating\r",
+            "Little is new"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Samsung Galaxy Tab S10 FE+",
+        "image": "https://i.pcmag.com/imagery/reviews/030mYddK9TDv0Few6QPHD7Y-1..v1746122460.jpg",
+        "pros": [
+            "Large, sharp display\r",
+            "Thin and light design\r",
+            "Impressive performance\r",
+            "Includes S Pen stylus\r",
+            "Powerful productivity software"
+        ],
+        "cons": [
+            "No Galaxy AI\r",
+            "5G limited to smaller model"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Samsung Galaxy Tab S11 Ultra",
+        "image": "https://i.pcmag.com/imagery/reviews/07ts4oRAHguyGZ2vXhhO8IN-1..v1759244565.jpg",
+        "pros": [
+            "Large, gorgeous display\r",
+            "Fantastic performance\r",
+            "Long battery life\r",
+            "Productivity-focused software\r",
+            "Included S Pen stylus"
+        ],
+        "cons": [
+            "Big and heavy\r",
+            "Expensive"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Samsung Galaxy Tab A9+",
+        "image": "https://i.pcmag.com/imagery/reviews/01eb17zxmEiSBZAvZVKrTCU-12..v1711553000.jpg",
+        "pros": [
+            "Affordable\r",
+            "Large screen\r",
+            "Good performance\r",
+            "Expandable storage\r",
+            "Software aids productivity"
+        ],
+        "cons": [
+            "No fingerprint sensor\r",
+            "Low base storage"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Apple iPad Mini 128GB 8.3\" A17 Pro WiFi Tablet (Blue)",
+        "image": "https://i.pcmag.com/imagery/reviews/07vogXFMTHjBJySlYfdY2mz-3..v1730396449.jpg",
+        "pros": [
+            "Compact and portable\r",
+            "High-quality hardware\r",
+            "Solid performance\r",
+            "Supports Apple Intelligence\r",
+            "Works with Apple Pencil Pro"
+        ],
+        "cons": [
+            "Dated design \r",
+            "Few real upgrades"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "Amazon Fire HD 8 (2024)",
+        "image": "https://i.pcmag.com/imagery/reviews/047nl8R4o46dpZ4ra2oBSUS-16..v1729199990.jpg",
+        "pros": [
+            "Affordable\r",
+            "Good battery life\r",
+            "Lightweight"
+        ],
+        "cons": [
+            "So-so display\r",
+            "Limited app support\r",
+            "Poor cameras"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tablets"
+    },
+    {
+        "name": "TP-Link Archer AXE75",
+        "image": "https://i.pcmag.com/imagery/reviews/07A0r5DrwbHpGv2RFnMVEfj-1..v1666886324.jpg",
+        "pros": [
+            "Easy to install\r",
+            "Reasonably priced\r",
+            "6GHz transmissions\r",
+            "Solid throughput performance\r",
+            "Includes HomeShield software\r",
+            "Mesh ready"
+        ],
+        "cons": [
+            "Middling file transfer performance\r",
+            "No multi-gig ports\r",
+            "Some features require a subscription"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "TP-Link Archer BE3600",
+        "image": "https://i.pcmag.com/imagery/reviews/01Tic22JUI9HyHQke8Dw70H-3..v1740603703.jpg",
+        "pros": [
+            "Reasonably priced\r",
+            "Solid throughput performance\r",
+            "Multi-gig connectivity\r",
+            "Includes parental controls and network security software"
+        ],
+        "cons": [
+            "No 6GHz band\r",
+            "Does not support 320MHz channels\r",
+            "Middling signal coverage"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "Asus RT-BE96U Router",
+        "image": "https://i.pcmag.com/imagery/reviews/01wieIGlUSgLXxpgf3aqKMn-1..v1716225532.jpg",
+        "pros": [
+            "Strong performance\r",
+            "Wi-Fi 7 support with 6GHz transmissions\r",
+            "10GbE WAN/LAN\r",
+            "320MHz channel bandwidth\r",
+            "Includes parental control and network security software"
+        ],
+        "cons": [
+            "Expensive\r",
+            "Physically large"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "TP-Link Archer AXE95 AXE7800 Tri-Band Wi-Fi 6E Router",
+        "image": "https://i.pcmag.com/imagery/reviews/006daH6ccfN63yECcqBYqHY-1..v1714502700.jpg",
+        "pros": [
+            "Fast throughput performance\r",
+            "Multi-gig WAN/LAN\r",
+            "6GHz transmissions\r",
+            "Includes parental control and network security tools\r",
+            "Mesh ready"
+        ],
+        "cons": [
+            "Pricey\r",
+            "Middling file-transfer performance"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "TP-Link Archer GE650 BE11000 Tri-Band Wi-Fi 7 Gaming Router",
+        "image": "https://i.pcmag.com/imagery/reviews/06uUSjK1qtDhNpXavNa7kOL-4-hero-image-gallery..v1761313025.jpg",
+        "pros": [
+            "Reasonably priced\r",
+            "Superb throughput performance\r",
+            "Gamer-friendly features\r",
+            "Lots of multi-gig networking ports\r",
+            "6GHz transmissions"
+        ],
+        "cons": [
+            "Some HomeShield features cost extra\r",
+            "Short 6GHz range"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "eero Pro 7",
+        "image": "https://i.pcmag.com/imagery/reviews/03Xmi9gA1y5eLsIH04N7h1e-1..v1751994238.jpg",
+        "pros": [
+            "Easy to install\r",
+            "Supports Thread, Matter, and Zigbee\r",
+            "Uses the 6GHz radio band\r",
+            "Good performance\r",
+            "5GbE networking"
+        ],
+        "cons": [
+            "Parental control and network security software cost extra\r",
+            "No USB ports"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "eero 6+",
+        "image": "https://i.pcmag.com/imagery/reviews/06Yp8vwoDNGjjKuXaniOoM2-1..v1651594378.png",
+        "pros": [
+            "Excellent performance\r",
+            "Easy to install and manage\r",
+            "Controls home automation devices\r",
+            "Supports 160MHz channels"
+        ],
+        "cons": [
+            "Pricey\r",
+            "Lacks USB connectivity\r",
+            "Some features require a subscription"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "Wyze Wi-Fi 6E Mesh Router Pro",
+        "image": "https://i.pcmag.com/imagery/reviews/02xHZWwOBOxgSFd6ikS3aIS-1..v1679417620.jpg",
+        "pros": [
+            "Reasonably priced\r",
+            "Wi-Fi 6E support\r",
+            "Strong 5GHz throughput performance\r",
+            "Multi-gig Ethernet and USB connectivity\r",
+            "Built-in network security software\r",
+            "Low-profile nodes"
+        ],
+        "cons": [
+            "Lacks strong parental controls\r",
+            "Limited settings"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "Asus ROG Rapture GT6 Wi-Fi 6 Gaming Mesh System",
+        "image": "https://i.pcmag.com/imagery/reviews/02QjU1PKYtejR20SgLoDCcH-8..v1696273394.jpg",
+        "pros": [
+            "Multi-gig WAN with strong broadcast signal\r",
+            "Sleek design\r",
+            "Speedy throughput performance\r",
+            "Lots of game-friendly features\r",
+            "Included anti-malware and parental control software"
+        ],
+        "cons": [
+            "Expensive"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-wireless-routers"
+    },
+    {
+        "name": "HP LaserJet M209d Printer",
+        "image": "https://i.pcmag.com/imagery/reviews/04ZSQUDJ0DBE85ylh4UQWdu-1..v1729860442.gif",
+        "pros": [
+            "Better print quality than most lasers in its price range\r",
+            "Front-loading tray for easy refills and paper-type changes\r",
+            "150-sheet capacity\r",
+            "Automatic duplex (two-sided) printing"
+        ],
+        "cons": [
+            "No bypass paper feed or optional additional trays\r",
+            "No Wi-Fi or Ethernet\r",
+            "Does not support mobile printing"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Epson EcoTank ET-2980",
+        "image": "https://i.pcmag.com/imagery/reviews/05e5uUcDYK50auOj5r26UCs-1..v1747582151.jpg",
+        "pros": [
+            "Prints, scans, and copies\r",
+            "Low running costs\r",
+            "Automatic print duplexing\r",
+            "Supports mobile printing and scanning\r",
+            "USB and Wi-Fi connectivity"
+        ],
+        "cons": [
+            "Scanning limited to flatbed only\r",
+            "Only one paper tray and a 100-page capacity\r",
+            "No Ethernet port"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Epson EcoTank ET-3950",
+        "image": "https://i.pcmag.com/imagery/reviews/07LnVqC48Ak1lNw2mHDzWO8-1..v1753892421.jpg",
+        "pros": [
+            "Supports printing, scanning, and copying\r",
+            "Low running cost \r",
+            "Automatic duplex (two-sided) printing and scanning\r",
+            "Robust mobile printing and scanning features"
+        ],
+        "cons": [
+            "Duplex scanning uses a reversing ADF rather than a single-pass ADF\r",
+            "Only one paper input tray"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Epson EcoTank Pro ET-5850",
+        "image": "https://i.pcmag.com/imagery/reviews/00cEBzEwT5mjSNs0KUZ1BBy-7..v1587391657.jpg",
+        "pros": [
+            "Very low running costs\r",
+            "Terrific print quality\r",
+            "Auto-duplexing ADF\r",
+            "PrecisionCore 4S printhead\r",
+            "Excellent mobile connectivity options\r",
+            "Two-year warranty with registration"
+        ],
+        "cons": [
+            "High initial purchase price"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Brother MFC-L3780CDW",
+        "image": "https://i.pcmag.com/imagery/reviews/047qI5MP7jhGTBXD2OqdTIH-2..v1701710336.jpg",
+        "pros": [
+            "Prints, scans, copies, and faxes\r",
+            "Relatively fast\r",
+            "Competitive toner costs\r",
+            "Excellent print, copy, and scan quality\r",
+            "50-page single-pass auto-duplexing ADF\r",
+            "Wide range of wireless connection options, including NFC"
+        ],
+        "cons": [
+            "Modest 30-sheet multipurpose tray"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Brother MFC-L2900DW XL",
+        "image": "https://i.pcmag.com/imagery/reviews/03mVNzs87tg2FfUfQy2RiwQ-1..v1735332737.jpg",
+        "pros": [
+            "Prints, scans, copies, and faxes\r",
+            "250-sheet paper tray; single-sheet manual feed\r",
+            "50-sheet automatic document feeder\r",
+            "Automatic duplex printing; single-pass duplexing for scanning\r",
+            "Compact size suitable for small offices or personal printing"
+        ],
+        "cons": [
+            "Separate imaging unit requires costly replacement\r",
+            "No option for additional paper trays"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Epson Expression Photo XP-8800 Wireless Color All-in-One Printer",
+        "image": "https://i.pcmag.com/imagery/reviews/03xBW8jL7vsHZrM3T5h6Dod-8..v1738705153.jpg",
+        "pros": [
+            "Prints, scans, and copies\r",
+            "Mobile printing support\r",
+            "Prints from and scans to USB memory and SD cards\r",
+            "Two paper trays and automatic print duplexing (two-sided printing)"
+        ],
+        "cons": [
+            "No automatic document feeder\r",
+            "Scans up to letter and A4 size only\r",
+            "Lackluster quality when copying photos"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Canon Selphy QX20",
+        "image": "https://i.pcmag.com/imagery/reviews/01tKOB3r38MKasL1UWWaI9A-1..v1733330876.jpg",
+        "pros": [
+            "Dye-sub technology delivers high-quality, long-lasting prints\r",
+            "Supports borders, rounded borders, and three-sided borderless printing\r",
+            "Prints on both square (2.7-by-2.7-inch) and card-size (2.1-by-3.3-inch) media\r",
+            "Prints from Android and iOS devices via Wi-Fi\r",
+            "Easy-to-use app"
+        ],
+        "cons": [
+            "Prints' peel-off backing can be frustrating to remove\r",
+            "Fully borderless printing not supported"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Brother PocketJet PJ883",
+        "image": "https://i.pcmag.com/imagery/reviews/02RS0gDybKWV1uAcTesNZ1r-1..v1664730189.jpg",
+        "pros": [
+            "Smaller and lighter than mobile inkjets\r",
+            "Surprisingly good output quality\r",
+            "Prints via USB, Wi-Fi, Wi-Fi Direct, and Bluetooth\r",
+            "Thermal paper eliminates any need for ink"
+        ],
+        "cons": [
+            "Pricey\r",
+            "Monochrome printing only"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "Epson LabelWorks LW-PX300",
+        "image": "https://i.pcmag.com/imagery/reviews/04V6HC5DqKA7rd04OS5fbv8-1..v1629998856.jpg",
+        "pros": [
+            "Affordable, industrial-style labeling",
+            "Easy-to-use handheld design with QWERTY keyboard",
+            "Tape choices include plastic, vinyl, magnetic, and fluorescent up to 18mm",
+            "Saves up to 50 labels in memory for easy reprinting",
+            "Lifetime warranty"
+        ],
+        "cons": [
+            "Noticeably slow print speed",
+            "Doesn't connect to a PC or mobile device for printing",
+            "Batteries not included"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-printers"
+    },
+    {
+        "name": "HP Series 7 Pro 34 inch WQHD Conferencing Monitor (734pm)",
+        "image": "https://i.pcmag.com/imagery/reviews/00SC9EgkRCdUw0IDIYDvltC-1..v1750970753.jpg",
+        "pros": [
+            "5MP Poly Studio AI webcam\r",
+            "Thunderbolt 4 in (with 100W power delivery) and out ports, plus DisplayPort out for monitor daisy-chaining\r",
+            "Ethernet jack and USB hub\r",
+            "Great sRGB and DCI-P3 color coverage, and excellent color accuracy\r",
+            "120Hz refresh rate and AMD FreeSync Premium support"
+        ],
+        "cons": [
+            "A bit pricey\r",
+            "Pixel density low for dedicated creative work"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "BenQ GW2486TC",
+        "image": "https://i.pcmag.com/imagery/reviews/00XlvduIO1JFGDNEIVkRqeD-1..v1749080835.jpg",
+        "pros": [
+            "Full sRGB color coverage\r",
+            "Supports height, tilt, swivel, and pivot adjustment\r",
+            "Good contrast ratio for an IPS monitor\r",
+            "Generous port selection\r",
+            "100Hz refresh rate"
+        ],
+        "cons": [
+            "Awkward OSD control buttons instead of mini-joystick controller\r",
+            "Modest resolution and brightness"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "HP Omen Transcend 32 OLED",
+        "image": "https://i.pcmag.com/imagery/reviews/03Enyq2A95Ts0eMBZ2dqaDi-1..v1741212914.jpg",
+        "pros": [
+            "Excellent color range\r",
+            "Stylish design with RGB lighting\r",
+            "Wide I/O port variety\r",
+            "Great sound from built-in speakers"
+        ],
+        "cons": [
+            "Expensive\r",
+            "Massive power brick"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "Asus TUF Gaming VG27AQL3A",
+        "image": "https://i.pcmag.com/imagery/reviews/077fIDlJujYh9oXQiD2dzSY-1..v1722611927.jpg",
+        "pros": [
+            "Relatively affordable\r",
+            "Excellent color accuracy\r",
+            "Support for AMD FreeSync Premium \r",
+            "Nvidia G-Sync Compatible"
+        ],
+        "cons": [
+            "Poor audio quality from built-in speakers\r",
+            "Not the most handsome monitor"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "HP E45c G5 DQHD Curved Monitor",
+        "image": "https://i.pcmag.com/imagery/reviews/04yXpm5uyjix6ORSzFZVOrA-1..v1693014357.jpg",
+        "pros": [
+            "Bright\r",
+            "Full sRGB color coverage\r",
+            "Two USB-C ports provide up to 100W USB power delivery\r",
+            "USB-A hub\r",
+            "165Hz refresh rate\r",
+            "Unique software, including KVM functionality\r",
+            "Intuitive mini joystick controller"
+        ],
+        "cons": [
+            "No webcam"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "MSI MPG 271QR QD-OLED X50",
+        "image": "https://i.pcmag.com/imagery/reviews/02gG4XCyyTQpkfImZYWUh6t-9-hero-image-gallery..v1759761855.jpg",
+        "pros": [
+            "500Hz peak refresh rate and low tested input lag\r",
+            "Impressive color range across multiple color spaces\r",
+            "Features both DisplayPort 2.1 and HDMI 2.1 inputs\r",
+            "Outstanding HDR implementation\r",
+            "Extra-adjustable stand"
+        ],
+        "cons": [
+            "Cabinet is a little plain\r",
+            "AI features may have only niche appeal"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "HP Series 5 Pro 14” WQXGA Portable Monitor (514pn)",
+        "image": "https://i.pcmag.com/imagery/reviews/040ArVso0lfvyQpTdeJAsfq-6-hero-image-gallery..v1759853259.jpg",
+        "pros": [
+            "High-resolution 16:10 panel\r",
+            "One of the brightest portable monitors we've tested\r",
+            "Excellent contrast\r",
+            "Full sRGB, Adobe RGB, and DCI-P3 color coverage\r",
+            "Thin, lightweight, sleek aluminum frame\r",
+            "Sturdy fold-out kickstand"
+        ],
+        "cons": [
+            "Lacks a protective sleeve for travel\r",
+            "Limited to USB-C connectivity"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "Samsung Smart Monitor M9 (M90SF)",
+        "image": "https://i.pcmag.com/imagery/reviews/03n21V4D8grBcVbFD25xMcM-18-hero-image-gallery..v1771569442.jpg",
+        "pros": [
+            "32-inch 4K OLED screen\r",
+            "165Hz refresh rate and adaptive sync compatibility\r",
+            "Integrates Samsung TV Plus and Xbox Game Pass\r",
+            "Above-grade built-in speakers\r",
+            "4K webcam\r",
+            "SmartThings integration enables control of smart-home devices"
+        ],
+        "cons": [
+            "Pricey for a 32-inch panel\r",
+            "Light on ports"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "Dell 24 Touch USB-C Hub Monitor (P2424HT)",
+        "image": "https://i.pcmag.com/imagery/reviews/05T2meTMq6kRrYQ6lwYLjfp-1..v1694575034.jpg",
+        "pros": [
+            "Responsive touch screen\r",
+            "Articulating stand\r",
+            "Ethernet connectivity\r",
+            "USB hub\r",
+            "90-watt power delivery\r",
+            "Bright, with excellent contrast and full sRGB color coverage"
+        ],
+        "cons": [
+            "Limited to full HD (no 4K option)\r",
+            "Lacks stylus for touch screen"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "Wacom Cintiq Pro 27",
+        "image": "https://i.pcmag.com/imagery/reviews/06g4m57h0gMzNctMvInclIT-1..v1673468570.jpg",
+        "pros": [
+            "Fantastic resolution and color\r",
+            "Highly accurate stylus and screen interaction\r",
+            "Useful customizable controls on both display and stylus\r",
+            "Stylus ships with custom grips, replacement nibs\r",
+            "Well-designed app"
+        ],
+        "cons": [
+            "Expensive, even without the stand\r",
+            "Huge and heavy"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-computer-monitors"
+    },
+    {
+        "name": "Fujifilm X100VI",
+        "image": "https://i.pcmag.com/imagery/reviews/03sAVRhRL6QgW8V3aqCl7j5-1..v1714078082.jpg",
+        "pros": [
+            "Stunning retro industrial design\r",
+            "Magnesium and aluminum build materials\r",
+            "Clever optical-electronic hybrid viewfinder\r",
+            "Stabilized 40MP image sensor with digital zoom\r",
+            "Wide-aperture prime lens with built-in ND filter\r",
+            "Robust, dial-driven controls\r",
+            "Light, carry-friendly frame"
+        ],
+        "cons": [
+            "Requires accessories for full weather protection"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "Nikon Z5II",
+        "image": "https://i.pcmag.com/imagery/reviews/00jtbqwNr7tnuftCsU9avpG-8..v1752697233.jpg",
+        "pros": [
+            "Stabilized full-frame image sensor\r",
+            "Large, sharp OLED viewfinder\r",
+            "Up to 14fps Raw capture with 3D Tracking focus\r",
+            "Dust- and splash-resistant construction\r",
+            "Dual memory card slots for redundant recording\r",
+            "Records N-Raw video to SDXC cards"
+        ],
+        "cons": [
+            "Middle of the road battery life"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "Sony a7 V",
+        "image": "https://i.pcmag.com/imagery/reviews/028hImMRSQN1gaOkeDKtHsS-7-hero-image-gallery..v1765557473.jpg",
+        "pros": [
+            "33MP full-frame sensor leaves room for cropping\r",
+            "Large EVF and dual articulating rear screen\r",
+            "30fps tracking at 14-bit Raw with pre-capture mode\r",
+            "Robust subject detection with class-leading focus tracking\r",
+            "Full-width 4K60 video and Super35 4K120 slow motion\r",
+            "Works with CFe and SDXC memory cards\r",
+            "Outstanding battery life"
+        ],
+        "cons": [
+            "Video features lag behind competitors"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "Sony a7R VI",
+        "image": "https://i.pcmag.com/imagery/reviews/05JjeyUW3oOOTs2AUDyWrF0-7-hero-image-gallery..v1777988642.jpg",
+        "pros": [
+            "66MP Stacked CMOS sensor\r",
+            "Up to 30fps drive with focus tracking\r",
+            "8K30 and 4K120 video with 10-bit color\r",
+            "Smart, reliable subject detection\r",
+            "Largest, brightest viewfinder in a full-frame camera\r",
+            "Class-leading battery life"
+        ],
+        "cons": [
+            "Large file sizes\r",
+            "Rear LCD pales in comparison with EVF"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "DJI Osmo Action 6",
+        "image": "https://i.pcmag.com/imagery/reviews/01SaAq0X3eF0zJ9r6X71Ndi-7-hero-image-gallery..v1777049747.jpg",
+        "pros": [
+            "10-bit 4K120 and 8K30 recording\r",
+            "Supports 16:9, 4:3, and 1:1 aspect ratios\r",
+            "Variable aperture F2-4 lens\r",
+            "Outstanding battery life\r",
+            "Front and rear touch displays\r",
+            "Waterproof to 65.6 feet\r",
+            "Small, mountable design"
+        ],
+        "cons": [
+            "Smartphones are better in low light\r",
+            "Doesn't match GoPro's app and cloud features"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "Panasonic Lumix DC-G9 II",
+        "image": "https://i.pcmag.com/imagery/roundup-products/01qWyuMaw4LkgNupN7Rt5qN..v1698940683.jpg",
+        "pros": [
+            "Crisp 25MP photos with 100MP multi-sampling\r",
+            "Fast phase detect focus system\r",
+            "Effective subject recognition and tracking\r",
+            "Large, 120fps electronic viewfinder\r",
+            "16-bit Raw images handle edits well\r",
+            "Fantastic control scheme\r",
+            "Stabilized 10-bit video\r",
+            "Works with Micro Four Thirds lens library"
+        ],
+        "cons": [
+            "Oversized body for Micro Four Thirds\r",
+            "Omits UVC/UAC webcam support\r",
+            "Middling battery life"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "Camp Snap Screen Free Digital Camera",
+        "image": "https://i.pcmag.com/imagery/reviews/067c1W0Q6jkWWRAqRI6hwOi-7-hero-image-gallery..v1751037024.jpg",
+        "pros": [
+            "Simple, one-button operation\r",
+            "No rear LCD for distraction-free photography\r",
+            "Lets you make and load your own color profiles for artistic effects\r",
+            "USB-C charging and transfer\r",
+            "Pre-loaded with memory card that holds 2,000 photos\r",
+            "Waterproof case available"
+        ],
+        "cons": [
+            "Snobby photogs will hate it\r",
+            "May miss candids due to shutter lag\r",
+            "LED flash doesn't freeze motion like Xenon"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "Canon EOS R50 V",
+        "image": "https://i.pcmag.com/imagery/reviews/04iFTElcBhjrupiQq6rRawA-7-hero-image-gallery..v1758207374.jpg",
+        "pros": [
+            "Records 10-bit 4K30 with full sensor width\r",
+            "More than a dozen color profiles and C-Log3 support\r",
+            "Dual tripod mounts for widescreen and vertical recording\r",
+            "Clear sound from three-capsule mic system\r",
+            "24MP stills with mechanical shutter for flash sync"
+        ],
+        "cons": [
+            "Cropped angle of view at 4K60\r",
+            "Image sensor isn't stabilized\r",
+            "May overheat during long-form recording"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "Nikon Z50II",
+        "image": "https://i.pcmag.com/imagery/roundup-products/01XRxInYqAY5DUGL8kfUMX7..v1738247194.jpg",
+        "pros": [
+            "3D Tracking supports up to 30fps focus drive\r",
+            "Sizable buffer for burst photography\r",
+            "Full-width 4K30 and cropped 4K60 with 10-bit color\r",
+            "Easily accessible color profiles and filters\r",
+            "Light and compact build with weather protection\r",
+            "Flip-out LCD with touch support and eye-level viewfinder\r",
+            "Built-in flash"
+        ],
+        "cons": [
+            "Mediocre battery life\r",
+            "Pre-capture mode restricted to JPGs\r",
+            "Omits focus joystick"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "DJI Osmo Pocket 3",
+        "image": "https://i.pcmag.com/imagery/reviews/06nUJgxfJZnJv4a4F8i1bDz-1..v1697830126.jpg",
+        "pros": [
+            "Large image sensor excels in dim light\r",
+            "Excellent battery life\r",
+            "Records long clips without overheating\r",
+            "Built-in wireless mic support \r",
+            "USB-C charging"
+        ],
+        "cons": [
+            "Not rugged or weatherproof\r",
+            "Costs more than the Pocket 2"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-digital-cameras"
+    },
+    {
+        "name": "Hisense 65U65QF",
+        "image": "https://i.pcmag.com/imagery/reviews/00Ng68G6ZImlYTcMm5ip1yq-1..v1756987528.jpg",
+        "pros": [
+            "Affordable\r",
+            "Bright, colorful picture\r",
+            "144Hz with AMD FreeSync Premium Pro\r",
+            "Apple AirPlay"
+        ],
+        "cons": [
+            "Some light bloom\r",
+            "No hands-free voice control"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "LG Evo C5 65-Inch OLED TV (OLED65C5PUA)",
+        "image": "https://i.pcmag.com/imagery/reviews/02X3Ah7HclZOPTCIDBTOT1a-1..v1759509723.jpg",
+        "pros": [
+            "Vivid, accurate colors\r",
+            "Excellent contrast and detail\r",
+            "Sleek design\r",
+            "WebOS with Apple AirPlay, Google Cast, and hands-free Alexa"
+        ],
+        "cons": [
+            "Not the brightest OLED\r",
+            "No ATSC 3.0"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "Panasonic 65-Inch Z95B OLED TV (TV-65Z95BP)",
+        "image": "https://i.pcmag.com/imagery/reviews/010BG0oxW2XYZsshgjpQNNA-1..v1770067158.jpg",
+        "pros": [
+            "Very bright picture\r",
+            "Wide, accurate color\r",
+            "Built-in 5.1.2-channel spatial audio system\r",
+            "Fire TV with hands-free Alexa+, Apple AirPlay\r",
+            "ATSC 3.0 tuner"
+        ],
+        "cons": [
+            "Expensive\r",
+            "Chunky design"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "Hisense 65U8QG",
+        "image": "https://i.pcmag.com/imagery/reviews/03fqdjDUaU8wGPIyDnSJfj8-1..v1747400034.jpg",
+        "pros": [
+            "Incredibly bright picture\r",
+            "Deep blacks\r",
+            "Wide, accurate colors\r",
+            "4.1.2-channel spatial audio system\r",
+            "165Hz VRR with AMD FreeSync Premium Pro\r",
+            "Apple AirPlay and Google Cast\r",
+            "Side-mounted USB-C port that supports DisplayPort video"
+        ],
+        "cons": [
+            "Only three HDMI ports\r",
+            "Slight light bloom\r",
+            "More expensive than its predecessor"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "Roku 65-Inch Pro Series Mini-LED TV (2025)",
+        "image": "https://i.pcmag.com/imagery/reviews/05vnQyFt3Z7rtxRhd3V2q6v-1..v1750445249.jpg",
+        "pros": [
+            "Bright, colorful picture\r",
+            "Simple, easy-to-use interface\r",
+            "Hands-free voice control\r",
+            "Remote finder"
+        ],
+        "cons": [
+            "No full voice assistant\r",
+            "Lacks ATSC 3.0"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "Vizio 65-Inch Mini LED Quantum 4K Smart TV (VQM65C-1004)",
+        "image": "https://i.pcmag.com/imagery/reviews/06k0B0K1Six6R5HiGOcfse3-1..v1774889961.jpg",
+        "pros": [
+            "Excellent color performance\r",
+            "Satisfyingly bright\r",
+            "Supports Apple AirPlay and Google Cast\r",
+            "Inexpensive"
+        ],
+        "cons": [
+            "Only three HDMI ports\r",
+            "Occasionally clipped highlights and muddy shadows\r",
+            "Limited voice control features"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "65\" Amazon Fire TV Omni Mini-LED Series 4K 144Hz Smart TV",
+        "image": "https://i.pcmag.com/imagery/reviews/06rdApV1Qus6GS96kmqQr5k-1..v1734380646.jpg",
+        "pros": [
+            "Bright picture with balanced color and strong contrast\r",
+            "Hands-free Alexa integration\r",
+            "Supports Apple AirPlay 2\r",
+            "120Hz with VRR and AMD FreeSync Premium Pro"
+        ],
+        "cons": [
+            "Color gamut isn't as wide as competitors\r",
+            "Can suffer from light bloom"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "Samsung 65-Inch S95F OLED TV",
+        "image": "https://i.pcmag.com/imagery/reviews/06NnS1MNPu6cdVDCakhast9-1..v1744303186.jpg",
+        "pros": [
+            "Very bright OLED panel\r",
+            "Excellent color performance\r",
+            "4.2.2-channel speaker system\r",
+            "One Connect Box aids in cable management"
+        ],
+        "cons": [
+            "Expensive\r",
+            "No ATSC 3.0 or Dolby Vision\r",
+            "Only supports Wi-Fi 5"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "TCL 65-Inch QM9K Series QD-Mini LED TV (65QM9K)",
+        "image": "https://i.pcmag.com/imagery/reviews/02HHvWA8NzEp4eGX8Bhujaz-1..v1765823763.jpg",
+        "pros": [
+            "Very bright with wide colors\r",
+            "Little light bloom\r",
+            "Supports Apple AirPlay, Google Cast, and Google TV with hands-free Gemini"
+        ],
+        "cons": [
+            "High list price"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-tvs"
+    },
+    {
+        "name": "Apple AirPods Pro 3",
+        "image": "https://i.pcmag.com/imagery/reviews/053AiKnsNBmj1RaEg2uJGbH-4..v1757877420.jpg",
+        "pros": [
+            "Outstanding noise cancellation \r",
+            "Superb sound quality\r",
+            "Long battery life\r",
+            "Built-in heart rate monitor\r",
+            "Useful Live Translation capabilities\r",
+            "Comfortable, secure fit\r",
+            "Waterproof"
+        ],
+        "cons": [
+            "No user-adjustable EQ"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Apple AirPods Max 2",
+        "image": "https://i.pcmag.com/imagery/reviews/000X7J8orcI3lBDoTWdyFSC-1..v1774900096.jpg",
+        "pros": [
+            "Class-leading noise cancellation\r",
+            "Unbeatable transparency modes\r",
+            "Excellent audio performance\r",
+            "Deep ecosystem integration\r",
+            "Useful advanced features like Live Translation"
+        ],
+        "cons": [
+            "Expensive\r",
+            "No user-adjustable EQ\r",
+            "Only average battery life"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Bose QuietComfort Ultra Earbuds (2nd Gen)",
+        "image": "https://i.pcmag.com/imagery/reviews/02AvkyBwjLX8ZHcVC9ycigj-1..v1756142289.jpg",
+        "pros": [
+            "Incredibly effective noise cancellation\r",
+            "Outstanding audio with rich bass and bright highs\r",
+            "High-quality codec support\r",
+            "Good transparency modes\r",
+            "Wireless charging"
+        ],
+        "cons": [
+            "Large buds with finicky controls\r",
+            "EQ options could be better"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Sony WH-1000XM6",
+        "image": "https://i.pcmag.com/imagery/reviews/00GQdWCwRaI7xLpUaJ2C8rr-1..v1747235131.jpg",
+        "pros": [
+            "Outstanding noise cancellation\r",
+            "Exceptional audio response\r",
+            "Advanced Bluetooth codec support\r",
+            "Comfortable fit\r",
+            "Foldable design"
+        ],
+        "cons": [
+            "Expensive\r",
+            "Average battery life"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Earfun Air Pro 4+",
+        "image": "https://i.pcmag.com/imagery/reviews/00HvZ1alcxBtYkygUeJq3VF-10-hero-image-gallery..v1774459702.jpg",
+        "pros": [
+            "Friendly price\r",
+            "Excellent sound with powerful bass\r",
+            "Strong ANC\r",
+            "Broad codec supports\r",
+            "Feature-rich"
+        ],
+        "cons": [
+            "Touch controls can be finicky\r",
+            "Some minor app and LE audio issues"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "iClever BTH20",
+        "image": "https://i.pcmag.com/imagery/reviews/01Y2DhGv4FUwfzwQP3wlTnk-1..v1750260405.jpg",
+        "pros": [
+            "Comfortable, flexible fit\r",
+            "Long battery life\r",
+            "Active noise cancellation\r",
+            "AAC codec support"
+        ],
+        "cons": [
+            "Pricier than the competition\r",
+            "Mids can be hollow"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Apple AirPods 4 with Active Noise Cancellation",
+        "image": "https://i.pcmag.com/imagery/reviews/04OxokBPa0Tout5RYZ5W8NI-1..v1726161238.jpg",
+        "pros": [
+            "Full-bodied bass and clear highs\r",
+            "Impressive active noise cancellation\r",
+            "Hands-free Siri with gesture-based interactions \r",
+            "H2 chip enables multiple adaptive audio features"
+        ],
+        "cons": [
+            "Open design can cause inconsistent ear-to-ear fit\r",
+            "So-so battery life\r",
+            "No user-adjustable EQ"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Google Pixel Buds 2a ANC Wireless Earbuds (Hazel)",
+        "image": "https://i.pcmag.com/imagery/reviews/07rwIXbhar6YQJbtJLRPWef-1..v1759942402.jpg",
+        "pros": [
+            "Good noise cancellation for the price\r",
+            "Clear, natural audio\r",
+            "Comfortable fit\r",
+            "Voice access to Gemini\r",
+            "Long battery life\r",
+            "Affordable"
+        ],
+        "cons": [
+            "No wireless charging"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+        "image": "https://i.pcmag.com/imagery/reviews/01MgS3yc7ZJnzD94mQgYbgO-5..v1759417796.jpg",
+        "pros": [
+            "Crisp, detailed sound with deep bass\r",
+            "Excellent noise cancellation\r",
+            "Lossless audio via USB-C\r",
+            "Good battery life\r",
+            "Comfortable to wear\r",
+            "Quick to power on and connect"
+        ],
+        "cons": [
+            "High price\r",
+            "Basic app with limited EQ"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Sony WF-1000XM6",
+        "image": "https://i.pcmag.com/imagery/reviews/01tZDLcg4Fu73Ie2utgDUyF-1..v1770820441.jpg",
+        "pros": [
+            "Excellent audio response\r",
+            "Top codec support\r",
+            "Adjustable EQ\r",
+            "Solid battery life"
+        ],
+        "cons": [
+            "Finding a tight fit is tricky\r",
+            "Apple and Bose are better at noise cancellation\r",
+            "Expensive"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": "Beats Powerbeats Pro 2",
+        "image": "https://i.pcmag.com/imagery/reviews/01foUjZYt90iBE6gWfisI4S-1..v1739200459.jpg",
+        "pros": [
+            "Bass-forward audio\r",
+            "Secure and comfortable fit\r",
+            "Seamless iOS integration\r",
+            "Accurate heart rate monitoring\r",
+            "Solid battery life"
+        ],
+        "cons": [
+            "Pricey"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-headphones"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": "Vivint HomeProtect Pro",
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": "SimpliSafe Home Security System",
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": null,
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": "SimpliSafe",
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": "SimpliSafe The Beacon 10-Piece Wireless Home Security System",
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": "Ring Alarm 2nd Generation 5-Piece Kit",
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": "Ring Alarm 2nd Generation 8-Piece Kit",
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": "Ring Alarm Pro 14-Piece Kit With Built-in Eero Wi-Fi 6 Router",
+        "image": null,
+        "pros": [],
+        "cons": [],
+        "source_url": "https://www.pcmag.com/news/the-best-smart-home-devices-for-2020"
+    },
+    {
+        "name": "Netflix",
+        "image": "https://i.pcmag.com/imagery/reviews/05cItXL96l4LE9n02WfDR0h-5..v1582751026.png",
+        "pros": [
+            "High-quality original programming\r",
+            "A greater live sports push\r",
+            "Excellent apps and features\r",
+            "Offline downloads on mobile\r",
+            "Cool mobile games"
+        ],
+        "cons": [
+            "The ad-based tier doesn't include the full library\r",
+            "Growing increasingly expensive"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "Hulu",
+        "image": "https://i.pcmag.com/imagery/reviews/0142ww1h6aRqMkc4gP3zfUo-21..v1603983170.png",
+        "pros": [
+            "Excellent TV series selection\r",
+            "Extensive live TV channel lineup\r",
+            "Robust unlimited cloud DVR option\r",
+            "Available on nearly every media streaming device\r",
+            "Appealing bundle deals"
+        ],
+        "cons": [
+            "Base plan includes ads\r",
+            "Offline downloads require a premium account\r",
+            "Missing all Bally Sports and most SportsNet RSNs"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "Peacock",
+        "image": "https://i.pcmag.com/imagery/reviews/03trTp5ePbLXUpe661Udw6B-1..v1594828762.png",
+        "pros": [
+            "Many popular movies and network shows\r",
+            "Live sports\r",
+            "Flexible plan pricing\r",
+            "Supports multiple account profiles"
+        ],
+        "cons": [
+            "Constantly changing movie library\r",
+            "New users can't create a free account"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "Tubi",
+        "image": "https://i.pcmag.com/imagery/roundup-products/03ZfOOVFQ7u0OBVwbzqLXJd..v1769464751.png",
+        "pros": [
+            "Free\r",
+            "Extensive library of movies and shows\r",
+            "Live TV\r",
+            "Modern apps and interfaces\r",
+            "Supports watchlists \r",
+            "Parental control features"
+        ],
+        "cons": [
+            "720p streaming resolution cap\r",
+            "Lacks an ad-free option"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "YouTube TV",
+        "image": "https://i.pcmag.com/imagery/reviews/00dvhxzhahsa0pkayfadbni-6-hero-image-gallery..v1580232867.png",
+        "pros": [
+            "Excellent lineup of sports, news, and entertainment channels\r",
+            "Impressive viewing features for sports fans\r",
+            "Robust and easy-to-use DVR features\r",
+            "Intuitive interface\r",
+            "Supports three simultaneous streams per account by default\r",
+            "Excellent add-ons"
+        ],
+        "cons": [
+            "Expensive\r",
+            "Lacks most SportsNet and all Bally Sports RSNs"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "Amazon Prime Video",
+        "image": "https://i.pcmag.com/imagery/reviews/02disbivpmvtmexkrkxwy0w-13-hero-image-gallery..v1582749138.png",
+        "pros": [
+            "Excellent original content\r",
+            "4K and HDR streaming\r",
+            "Select live sports\r",
+            "Supports offline downloads, multiple viewer profiles, and audio descriptions\r",
+            "Lets you rent or buy movies and TV shows\r",
+            "Streams select movies currently in theaters"
+        ],
+        "cons": [
+            "Not as many high-quality original TV shows as competitors\r",
+            "4K content is locked to the Video Ultra tier"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "Disney+",
+        "image": "https://i.pcmag.com/imagery/reviews/06d8Po5VgMWjpiRU0RpZoul-18..v1711637649.jpg",
+        "pros": [
+            "Central hub for Disney-owned content\r",
+            "Lets you watch Hulu programming within the app\r",
+            "4K streaming\r",
+            "Good performance in testing"
+        ],
+        "cons": [
+            "Mostly relies on existing franchises\r",
+            "Hulu and ESPN content costs extra\r",
+            "Offline downloads locked to Premium tier"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "HBO Max",
+        "image": "https://i.pcmag.com/imagery/reviews/06Oau8UJO0of0q2R98bMSZ5-13..v1752088984.png",
+        "pros": [
+            "Huge catalog of popular shows and movies from many sources\r",
+            "Attractive apps\r",
+            "User profiles and parental control tools\r",
+            "Ad-free tier lets you download content for offline viewing\r",
+            "Live sports\r",
+            "Ultimate tier includes far more 4K content than the other plans"
+        ],
+        "cons": [
+            "Relatively expensive\r",
+            "Ad-supported tier doesn't support offline downloads\r",
+            "Potentially dramatic library changes"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "Crunchyroll",
+        "image": "https://i.pcmag.com/imagery/reviews/04rTxLoXlWShegCylsD3rQ7-11..v1583958677.png",
+        "pros": [
+            "Expansive anime library\r",
+            "All tiers support 1080p streaming\r",
+            "Many simulcast shows\r",
+            "Some original series\r",
+            "Manga and apparel store\r",
+            "Offline downloads"
+        ],
+        "cons": [
+            "Some interface clutter\r",
+            "No free tier\r",
+            "Few subtitle options"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "Curiosity Stream",
+        "image": "https://i.pcmag.com/imagery/reviews/03Ps30M9mUBQhGBtbvKn4fW-8..v1716993953.png",
+        "pros": [
+            "Thousands of titles\r",
+            "Impressive originals\r",
+            "Apps for most major streaming platforms\r",
+            "Entries are either in HD or 4K quality\r",
+            "Available worldwide\r",
+            "Affordable"
+        ],
+        "cons": [
+            "Limited language options beyond English\r",
+            "Somewhat narrow focus"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-video-streaming-services"
+    },
+    {
+        "name": "Proton VPN (Windows)",
+        "image": "https://i.pcmag.com/imagery/reviews/066pfhdQmzHcmyEMaZtToWq-77..v1653509931.jpg",
+        "pros": [
+            "Best free plan we've seen\r",
+            "Industry-leading privacy standards\r",
+            "Global server network\r",
+            "Slick, accessible client\r",
+            "Numerous additional privacy tools\r",
+            "Ample customer support options"
+        ],
+        "cons": [
+            "High latency scores in testing"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "NordVPN",
+        "image": "https://i.pcmag.com/imagery/reviews/04yO1RQQQj7e5kEow66iE52-31..v1602257660.png",
+        "pros": [
+            "Support for multi-hop, split tunneling, and Tor connections\r",
+            "Excellent speed results\r",
+            "Global server coverage\r",
+            "Wealth of available features and add-ons\r",
+            "Built-in antivirus tools"
+        ],
+        "cons": [
+            "Expensive, and annual pricing could be clearer\r",
+            "Antivirus component could be better"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "ExpressVPN",
+        "image": "https://i.pcmag.com/imagery/reviews/017J2F0SqocSaCiuU25mVZe-46..v1701449178.png",
+        "pros": [
+            "Large, diverse, widely distributed fleet of servers\r",
+            "Fast speed test results\r",
+            "Strong privacy and security practices\r",
+            "Support for post-quantum encryption protocols"
+        ],
+        "cons": [
+            "Expensive monthly and annual plans\r",
+            "No multi-hop connections"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "TunnelBear VPN",
+        "image": "https://i.pcmag.com/imagery/reviews/05oNvAO0EphfS2bLiUEyBmS-31..v1617043542.png",
+        "pros": [
+            "Unlimited simultaneous connections\r",
+            "Excellent privacy policy\r",
+            "Annual independent audits\r",
+            "Friendly, approachable design"
+        ],
+        "cons": [
+            "No multi-hop connections\r",
+            "Unimpressive customer support"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "CyberGhost VPN",
+        "image": "https://i.pcmag.com/imagery/reviews/01TmxQLjTF4WLPW7b3zwqTv-15..v1569473409.png",
+        "pros": [
+            "Extensive server network\r",
+            "Task-specific servers \r",
+            "Quarterly transparency reports\r",
+            "Impressive in-app privacy tools\r",
+            "Affordable long-term subscriptions"
+        ],
+        "cons": [
+            "No multi-hop connections\r",
+            "Limited add-ons\r",
+            "High monthly price"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "Surfshark VPN",
+        "image": "https://i.pcmag.com/imagery/reviews/04S1wwi1deiGuN21Ixcjcxv-52..v1620413332.png",
+        "pros": [
+            "Excellent server coverage and performance\r",
+            "Well-defined privacy policy\r",
+            "Regularly published transparency reports\r",
+            "Innovative Dausos security protocol\r",
+            "Affordable long-term plans"
+        ],
+        "cons": [
+            "High monthly cost (unless you opt for an annual plan)"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "IPVanish VPN",
+        "image": "https://i.pcmag.com/imagery/reviews/03fHQY9HD9MenUVqaTWcrGs-41..v1712846686.png",
+        "pros": [
+            "Unlimited simultaneous connections\r",
+            "Good speed results in testing\r",
+            "Customizable multi-hop servers\r",
+            "Transparent privacy policy\r",
+            "Knowledgeable support team"
+        ],
+        "cons": [
+            "Expensive\r",
+            "Confusing annual renewal rates\r",
+            "Mixed results unblocking Netflix"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "Mullvad VPN",
+        "image": "https://i.pcmag.com/imagery/reviews/01nYpmkt7TVqs7Xpj0YLjEg-1..v1589990558.png",
+        "pros": [
+            "Affordable\r",
+            "Requires no email or account information\r",
+            "Radically transparency\r",
+            "Stalwart privacy standards\r",
+            "Anonymous account system"
+        ],
+        "cons": [
+            "Awkward desktop interface\r",
+            "Modest server network\r",
+            "Inconsistent Netflix unblocking"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "Windscribe",
+        "image": "https://i.pcmag.com/imagery/reviews/04nsFjYxgdcYmKbESqG7dSM-9..v1718650718.jpg",
+        "pros": [
+            "Industry-leading company transparency and communication\r",
+            "Large number of payment options\r",
+            "Best free plan of any VPN we've tested\r",
+            "Anonymous signup allowed\r",
+            "Unlimited number of simultaneous connections and devices\r",
+            "Helpful AI support bot"
+        ],
+        "cons": [
+            "Short refund window"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "Hide.me VPN",
+        "image": "https://i.pcmag.com/imagery/reviews/05LPlniWsYSaFvNFu6P9tUf-49..v1750950300.png",
+        "pros": [
+            "Ten simultaneous connections\r",
+            "Reliable Netflix access\r",
+            "Privacy-first policies\r",
+            "Affordable\r",
+            "Full-featured free plan"
+        ],
+        "cons": [
+            "Average server numbers"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-vpn-services"
+    },
+    {
+        "name": "Bitdefender Antivirus Plus",
+        "image": "https://i.pcmag.com/imagery/reviews/04rK8yQu2cIXBMdJVdlQRnz-64..v1701895300.jpg",
+        "pros": [
+            "Excellent scores in independent lab tests \r",
+            "Perfect defense against phishing fraud\r",
+            "Multi-layered ransomware protection\r",
+            "Isolated browser for banking safety\r",
+            "Prevents advertisers from tracking you\r",
+            "Many security-centered bonus features\r",
+            "Protection for Windows, macOS, Android, and iOS"
+        ],
+        "cons": [
+            "Mediocre score in hands-on malware blocking test\r",
+            "Full VPN access requires a separate subscription"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    },
+    {
+        "name": "Norton AntiVirus Plus",
+        "image": "https://i.pcmag.com/imagery/reviews/00F5LnMyGOjRo1yu6Oadv0n-77..v1778620114.png",
+        "pros": [
+            "Perfect scores in independent lab tests \r",
+            "Excellent scores in hands-on tests\r",
+            "Ransomware Protection foils ransomware attacks\r",
+            "New protection for AI agents\r",
+            "Intelligent firewall\r",
+            "Includes vulnerability scan and other suite-level features"
+        ],
+        "cons": [
+            "Relatively expensive\r",
+            "Poor score in one hands-on test"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    },
+    {
+        "name": "McAfee AntiVirus",
+        "image": "https://i.pcmag.com/imagery/reviews/03ukCMGudzLvpPEiBrWPQHB-103..v1758133484.png",
+        "pros": [
+            "Near-perfect lab test scores\r",
+            "Excellent scores in our hands-on tests\r",
+            "Money-back virus protection pledge"
+        ],
+        "cons": [
+            "Missed two ransomware samples in testing\r",
+            "Protects just one PC with no volume discount"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    },
+    {
+        "name": "ESET NOD32 Antivirus",
+        "image": "https://i.pcmag.com/imagery/reviews/05t59oflK1m582k4XTFEmoa-45..v1768326141.png",
+        "pros": [
+            "Perfect scores from four independent labs \r",
+            "HIPS component blocks exploits\r",
+            "Comprehensive device control"
+        ],
+        "cons": [
+            "Poor score in our malware-blocking test\r",
+            "Ransomware protection not effective in testing"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    },
+    {
+        "name": "Emsisoft Anti-Malware",
+        "image": "https://i.pcmag.com/imagery/reviews/03bYahNDlXRarmO8SXzzN3h-47..v1769789847.png",
+        "pros": [
+            "Online console allows full remote management\r",
+            "Prevented all file-encrypting ransomware behavior in testing\r",
+            "Very good scores in our hands-on tests\r",
+            "Dangerous website blocking is browser-independent"
+        ],
+        "cons": [
+            "Unusually lengthy initial scan\r",
+            "Scores from just one independent lab"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    },
+    {
+        "name": "G Data Antivirus",
+        "image": "https://i.pcmag.com/imagery/reviews/06IHRW0jV9HIrGRgZJB0IIs-37..v1717174062.png",
+        "pros": [
+            "Good score on our hands-on malware protection test\r",
+            "Protects against banking Trojans, keyloggers, ransomware, and exploits\r",
+            "Relatively inexpensive\r",
+            "Includes spam filter"
+        ],
+        "cons": [
+            "Only one recent lab score available"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    },
+    {
+        "name": "Malwarebytes Premium Security",
+        "image": "https://i.pcmag.com/imagery/reviews/04bOCNG0JMZM6zSUTlLDwV7-39..v1694640437.jpg",
+        "pros": [
+            "Near-perfect score in malware blocking test \r",
+            "Very good protection against malicious and fraudulent sites\r",
+            "Ransomware protection detected all samples\r",
+            "Now includes tools and data breach reporting\r",
+            "Perfect score from one antivirus testing lab"
+        ],
+        "cons": [
+            "Some tools limited to Windows 11"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    },
+    {
+        "name": "Sophos Home Premium",
+        "image": "https://i.pcmag.com/imagery/reviews/06CppSdsIRaoysrMXtWPxgf-77..v1777555878.png",
+        "pros": [
+            "Excellent scores in our hands-on tests\r",
+            "Effective ransomware protection\r",
+            "Remotely manages up to 10 PCs or Macs\r",
+            "Inexpensive"
+        ],
+        "cons": [
+            "Limited results from testing labs\r",
+            "Ineffective parental control\r",
+            "Advanced features require uncommon tech expertise"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    },
+    {
+        "name": "Webroot Essentials",
+        "image": "https://i.pcmag.com/imagery/reviews/0638XMYgxmSVGfEAD7bpVGA-36..v1740603327.png",
+        "pros": [
+            "Small footprint on disk\r",
+            "Aced our hands-on tests\r",
+            "Can remediate ransomware damage\r",
+            "Includes LastPass password manager\r",
+            "Advanced features"
+        ],
+        "cons": [
+            "Limited lab test results\r",
+            "Advanced features require uncommon expertise"
+        ],
+        "source_url": "https://www.pcmag.com/picks/the-best-antivirus-protection"
+    }
+]
